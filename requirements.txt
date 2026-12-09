@@ -1,0 +1,2 @@
+# Runtime dependencies for this repository.
+# The catalog is currently data-only and has no third-party Python packages.
