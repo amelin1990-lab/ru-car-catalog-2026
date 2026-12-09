@@ -1,0 +1,8 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+ram_rampage;RAM;Rampage;I;Пикап;Пикап двойная кабина;Бензин, Дизель;/images/ram/ram_rampage_2026.png;RAM Rampage 2026 pickup exterior
+ram_1200;RAM;1200;II;Пикап;Пикап двойная кабина, Пикап одинарная кабина;Бензин, Дизель;/images/ram/ram_1200_2026.png;RAM 1200 2026 pickup truck
+ram_1500;RAM;1500;V (DT) Рестайлинг;Пикап;Пикап двойная кабина (Crew Cab), Пикап полуторная кабина (Quad Cab);Бензин, Гибрид;/images/ram/ram_1500_2026.png;RAM 1500 Tungsten 2026 pickup truck
+ram_1500_rho;RAM;1500 RHO;V (DT);Спорткар / Пикап;Пикап двойная кабина;Бензин;/images/ram/ram_1500_rho_2026.png;RAM 1500 RHO 2026 offroad pickup
+ram_1500_trx;RAM;1500 TRX;V (DT) Рестайлинг;Спорткар / Пикап;Пикап двойная кабина;Бензин;/images/ram/ram_1500_trx_2026.png;RAM 1500 TRX 2026 pickup truck
+ram_2500;RAM;2500;V (DJ) Рестайлинг;Пикап;Пикап двойная кабина, Пикап увеличенная кабина (Mega Cab);Бензин, Дизель;/images/ram/ram_2500_2026.png;RAM 2500 Power Wagon 2026 pickup
+ram_3500;RAM;3500;V (D2) Рестайлинг;Пикап;Пикап двойная кабина, Пикап со сдвоенными задними колесами (Dually);Бензин, Дизель;/images/ram/ram_3500_2026.png;RAM 3500 Heavy Duty 2026 pickup
