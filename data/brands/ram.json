@@ -1,0 +1,20 @@
+[
+  {
+    "id": "ram_1500",
+    "brand": "RAM",
+    "model": "1500",
+    "generation": "DT Рестайлинг",
+    "category": "Пикап",
+    "body_types": [
+      "Пикап двухдверный",
+      "Пикап с удлинённой кабиной",
+      "Пикап с четырёхдверной кабиной"
+    ],
+    "engine_types": [
+      "Бензин",
+      "Гибрид"
+    ],
+    "image_path": "/images/ram/ram_1500_2026.png",
+    "image_search_query": "RAM 1500 DT facelift 2026 pickup"
+  }
+]
