@@ -1,0 +1,17 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+audi_a3;Audi;A3;8Y (Рестайлинг);Легковой;Седан, Хэтчбек 5 дв.;Бензин;/images/audi/audi_a3_2026.jpg;Audi A3 8Y facelift 2026 exterior
+audi_a5;Audi;A5;III (B10);Легковой;Седан, Лифтбек;Бензин, Дизель;/images/audi/audi_a5_b10_2026.jpg;Audi A5 B10 2026 sedan sportback
+audi_a6;Audi;A6;VI (C9) / V (C8);Легковой;Седан, Универсал, Allroad;Бензин, Дизель, Гибрид;/images/audi/a6_2026.jpg;Audi A6 C9 2026 exterior
+audi_a7;Audi;A7;II (4K);Легковой;Лифтбек, Седан (A7L);Бензин, Дизель;/images/audi/audi_a7_2026.jpg;Audi A7 Sportback 2026
+audi_a8;Audi;A8;IV (D5) Рестайлинг;Легковой;Седан, Седан Long;Бензин, Дизель;/images/audi/audi_a8_2026.jpg;Audi A8 D5 facelift 2026
+audi_q2;Audi;Q2;I (GA) Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин;/images/audi/audi_q2_2026.jpg;Audi Q2L 2026 exterior
+audi_q3;Audi;Q3;II (F3) / III (FJ);Кроссовер;Внедорожник 5 дв., Sportback;Бензин;/images/audi/audi_q3_2026.jpg;Audi Q3 2026 exterior
+audi_q4_etron;Audi;Q4 e-tron;I (FZ);Электромобиль;Внедорожник 5 дв., Sportback;Электро;/images/audi/audi_q4_etron_2026.jpg;Audi Q4 e-tron 2026
+audi_q5;Audi;Q5;III (GU) / II (FY);Кроссовер;Внедорожник 5 дв., Sportback;Бензин, Дизель;/images/audi/audi_q5_gu_2026.jpg;Audi Q5 GU 2026 exterior
+audi_q6;Audi;Q6;I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/audi/audi_q6_2026.jpg;Audi Q6 SUV 2026
+audi_q6_etron;Audi;Q6 e-tron;I;Электромобиль;Внедорожник 5 дв., Sportback;Электро;/images/audi/audi_q6_etron_2026.jpg;Audi Q6 e-tron 2026
+audi_q7;Audi;Q7;II (4M) Рестайлинг / III (G8);Кроссовер;Внедорожник 5 дв.;Бензин, Дизель;/images/audi/audi_q7_2026.jpg;Audi Q7 2026 exterior
+audi_q8;Audi;Q8;I (4M) Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Дизель;/images/audi/audi_q8_2026.jpg;Audi Q8 facelift 2026
+audi_q9;Audi;Q9;I;Внедорожник;Внедорожник 5 дв.;Бензин, Дизель;/images/audi/audi_q9_2026.jpg;Audi Q9 2026 SUV
+audi_etron_gt;Audi;e-tron GT;I Рестайлинг;Электромобиль;Седан;Электро;/images/audi/audi_etron_gt_2026.jpg;Audi e-tron GT 2026
+audi_rs_q8;Audi;RS Q8;I (4M) Рестайлинг;Спорткар / Кроссовер;Внедорожник 5 дв.;Бензин;/images/audi/audi_rs_q8_2026.jpg;Audi RS Q8 performance 2026
