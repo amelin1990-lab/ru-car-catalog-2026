@@ -1,2 +1,3 @@
-# Runtime dependencies for this repository.
-# The catalog is currently data-only and has no third-party Python packages.
+duckduckgo-search>=6.0.0
+requests>=2.31.0
+Pillow>=10.0.0
