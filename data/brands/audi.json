@@ -5,9 +5,14 @@
     "model": "A3",
     "generation": "8Y (Рестайлинг)",
     "category": "Легковой",
-    "body_types": ["Седан", "Хэтчбек 5 дв."],
-    "engine_types": ["Бензин"],
-    "image_path": "/images/audi/audi_a3_2026.jpg",
+    "body_types": [
+      "Седан",
+      "Хэтчбек 5 дв."
+    ],
+    "engine_types": [
+      "Бензин"
+    ],
+    "image_path": "/images/audi/audi_a3_2026.png",
     "image_search_query": "Audi A3 8Y facelift 2026 exterior"
   },
   {
@@ -16,9 +21,15 @@
     "model": "A5",
     "generation": "III (B10)",
     "category": "Легковой",
-    "body_types": ["Седан", "Лифтбек"],
-    "engine_types": ["Бензин", "Дизель"],
-    "image_path": "/images/audi/audi_a5_b10_2026.jpg",
+    "body_types": [
+      "Седан",
+      "Лифтбек"
+    ],
+    "engine_types": [
+      "Бензин",
+      "Дизель"
+    ],
+    "image_path": "/images/audi/audi_a5_b10_2026.png",
     "image_search_query": "Audi A5 B10 2026 sedan sportback"
   },
   {
@@ -27,9 +38,17 @@
     "model": "A6",
     "generation": "VI (C9) / V (C8)",
     "category": "Легковой",
-    "body_types": ["Седан", "Универсал", "Универсал повышенной проходимости"],
-    "engine_types": ["Бензин", "Дизель", "Гибрид"],
-    "image_path": "/images/audi/audi_a6_2026.jpg",
+    "body_types": [
+      "Седан",
+      "Универсал",
+      "Универсал повышенной проходимости"
+    ],
+    "engine_types": [
+      "Бензин",
+      "Дизель",
+      "Гибрид"
+    ],
+    "image_path": "/images/audi/audi_a6_2026.png",
     "image_search_query": "Audi A6 C9 2026 exterior"
   },
   {
@@ -38,9 +57,15 @@
     "model": "A7",
     "generation": "II (4K)",
     "category": "Легковой",
-    "body_types": ["Лифтбек", "Седан (A7L)"],
-    "engine_types": ["Бензин", "Дизель"],
-    "image_path": "/images/audi/audi_a7_2026.jpg",
+    "body_types": [
+      "Лифтбек",
+      "Седан (A7L)"
+    ],
+    "engine_types": [
+      "Бензин",
+      "Дизель"
+    ],
+    "image_path": "/images/audi/audi_a7_2026.png",
     "image_search_query": "Audi A7 Sportback 2026"
   },
   {
@@ -49,9 +74,15 @@
     "model": "A8",
     "generation": "IV (D5) Рестайлинг",
     "category": "Легковой",
-    "body_types": ["Седан", "Седан Long"],
-    "engine_types": ["Бензин", "Дизель"],
-    "image_path": "/images/audi/audi_a8_2026.jpg",
+    "body_types": [
+      "Седан",
+      "Седан Long"
+    ],
+    "engine_types": [
+      "Бензин",
+      "Дизель"
+    ],
+    "image_path": "/images/audi/audi_a8_2026.png",
     "image_search_query": "Audi A8 D5 facelift 2026"
   },
   {
@@ -60,9 +91,13 @@
     "model": "Q2",
     "generation": "I (GA) Рестайлинг",
     "category": "Кроссовер",
-    "body_types": ["Внедорожник 5 дв."],
-    "engine_types": ["Бензин"],
-    "image_path": "/images/audi/audi_q2_2026.jpg",
+    "body_types": [
+      "Внедорожник 5 дв."
+    ],
+    "engine_types": [
+      "Бензин"
+    ],
+    "image_path": "/images/audi/audi_q2_2026.png",
     "image_search_query": "Audi Q2L 2026 exterior"
   },
   {
@@ -71,9 +106,14 @@
     "model": "Q3",
     "generation": "II (F3) / III (FJ)",
     "category": "Кроссовер",
-    "body_types": ["Внедорожник 5 дв.", "Кросс-купе (Sportback)"],
-    "engine_types": ["Бензин"],
-    "image_path": "/images/audi/audi_q3_2026.jpg",
+    "body_types": [
+      "Внедорожник 5 дв.",
+      "Кросс-купе (Sportback)"
+    ],
+    "engine_types": [
+      "Бензин"
+    ],
+    "image_path": "/images/audi/audi_q3_2026.png",
     "image_search_query": "Audi Q3 2026 exterior"
   },
   {
@@ -82,9 +122,14 @@
     "model": "Q4 e-tron",
     "generation": "I (FZ)",
     "category": "Электромобиль",
-    "body_types": ["Внедорожник 5 дв.", "Кросс-купе (Sportback)"],
-    "engine_types": ["Электро"],
-    "image_path": "/images/audi/audi_q4_etron_2026.jpg",
+    "body_types": [
+      "Внедорожник 5 дв.",
+      "Кросс-купе (Sportback)"
+    ],
+    "engine_types": [
+      "Электро"
+    ],
+    "image_path": "/images/audi/audi_q4_etron_2026.png",
     "image_search_query": "Audi Q4 e-tron 2026"
   },
   {
@@ -93,9 +138,15 @@
     "model": "Q5",
     "generation": "III (GU) / II (FY)",
     "category": "Кроссовер",
-    "body_types": ["Внедорожник 5 дв.", "Кросс-купе (Sportback)"],
-    "engine_types": ["Бензин", "Дизель"],
-    "image_path": "/images/audi/audi_q5_gu_2026.jpg",
+    "body_types": [
+      "Внедорожник 5 дв.",
+      "Кросс-купе (Sportback)"
+    ],
+    "engine_types": [
+      "Бензин",
+      "Дизель"
+    ],
+    "image_path": "/images/audi/audi_q5_gu_2026.png",
     "image_search_query": "Audi Q5 GU 2026 exterior"
   },
   {
@@ -104,9 +155,13 @@
     "model": "Q6",
     "generation": "I",
     "category": "Кроссовер",
-    "body_types": ["Внедорожник 5 дв."],
-    "engine_types": ["Бензин"],
-    "image_path": "/images/audi/audi_q6_2026.jpg",
+    "body_types": [
+      "Внедорожник 5 дв."
+    ],
+    "engine_types": [
+      "Бензин"
+    ],
+    "image_path": "/images/audi/audi_q6_2026.png",
     "image_search_query": "Audi Q6 SUV 2026"
   },
   {
@@ -115,9 +170,14 @@
     "model": "Q6 e-tron",
     "generation": "I",
     "category": "Электромобиль",
-    "body_types": ["Внедорожник 5 дв.", "Кросс-купе (Sportback)"],
-    "engine_types": ["Электро"],
-    "image_path": "/images/audi/audi_q6_etron_2026.jpg",
+    "body_types": [
+      "Внедорожник 5 дв.",
+      "Кросс-купе (Sportback)"
+    ],
+    "engine_types": [
+      "Электро"
+    ],
+    "image_path": "/images/audi/audi_q6_etron_2026.png",
     "image_search_query": "Audi Q6 e-tron 2026"
   },
   {
@@ -126,9 +186,14 @@
     "model": "Q7",
     "generation": "II (4M) Рестайлинг / III (G8)",
     "category": "Кроссовер",
-    "body_types": ["Внедорожник 5 дв."],
-    "engine_types": ["Бензин", "Дизель"],
-    "image_path": "/images/audi/audi_q7_2026.jpg",
+    "body_types": [
+      "Внедорожник 5 дв."
+    ],
+    "engine_types": [
+      "Бензин",
+      "Дизель"
+    ],
+    "image_path": "/images/audi/audi_q7_2026.png",
     "image_search_query": "Audi Q7 2026 exterior"
   },
   {
@@ -137,9 +202,14 @@
     "model": "Q8",
     "generation": "I (4M) Рестайлинг",
     "category": "Кроссовер",
-    "body_types": ["Внедорожник 5 дв."],
-    "engine_types": ["Бензин", "Дизель"],
-    "image_path": "/images/audi/audi_q8_2026.jpg",
+    "body_types": [
+      "Внедорожник 5 дв."
+    ],
+    "engine_types": [
+      "Бензин",
+      "Дизель"
+    ],
+    "image_path": "/images/audi/audi_q8_2026.png",
     "image_search_query": "Audi Q8 facelift 2026"
   },
   {
@@ -148,9 +218,14 @@
     "model": "Q9",
     "generation": "I",
     "category": "Внедорожник",
-    "body_types": ["Внедорожник 5 дв."],
-    "engine_types": ["Бензин", "Дизель"],
-    "image_path": "/images/audi/audi_q9_2026.jpg",
+    "body_types": [
+      "Внедорожник 5 дв."
+    ],
+    "engine_types": [
+      "Бензин",
+      "Дизель"
+    ],
+    "image_path": "/images/audi/audi_q9_2026.png",
     "image_search_query": "Audi Q9 2026 SUV"
   },
   {
@@ -159,9 +234,13 @@
     "model": "e-tron GT",
     "generation": "I Рестайлинг",
     "category": "Электромобиль",
-    "body_types": ["Седан"],
-    "engine_types": ["Электро"],
-    "image_path": "/images/audi/audi_etron_gt_2026.jpg",
+    "body_types": [
+      "Седан"
+    ],
+    "engine_types": [
+      "Электро"
+    ],
+    "image_path": "/images/audi/audi_etron_gt_2026.png",
     "image_search_query": "Audi e-tron GT 2026"
   },
   {
@@ -170,9 +249,13 @@
     "model": "RS Q8",
     "generation": "I (4M) Рестайлинг",
     "category": "Спорткар / Кроссовер",
-    "body_types": ["Внедорожник 5 дв."],
-    "engine_types": ["Бензин"],
-    "image_path": "/images/audi/audi_rs_q8_2026.jpg",
+    "body_types": [
+      "Внедорожник 5 дв."
+    ],
+    "engine_types": [
+      "Бензин"
+    ],
+    "image_path": "/images/audi/audi_rs_q8_2026.png",
     "image_search_query": "Audi RS Q8 performance 2026"
   }
 ]
