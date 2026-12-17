@@ -1,0 +1,8 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+baic_u5_plus;BAIC;U5 Plus;I Рестайлинг;Легковой;Седан;Бензин;/images/baic/baic_u5_plus_2026.png;BAIC U5 Plus sedan exterior
+baic_x35;BAIC;X35;I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/baic/baic_x35_2026.png;BAIC X35 crossover exterior
+baic_x55;BAIC;X55;II;Кроссовер;Внедорожник 5 дв.;Бензин;/images/baic/baic_x55_2026.png;BAIC X55 II crossover exterior
+baic_x7;BAIC;X7;I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/baic/baic_x7_2026.png;BAIC X7 crossover exterior
+baic_x75;BAIC;X75;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин;/images/baic/baic_x75_2026.png;BAIC X75 crossover exterior
+baic_bj40;BAIC;BJ40;I Рестайлинг / II;Внедорожник;Внедорожник 5 дв.;Бензин, Дизель;/images/baic/baic_bj40_2026.png;BAIC BJ40 SUV exterior
+baic_bj60;BAIC;BJ60;I;Внедорожник;Внедорожник 5 дв.;Дизель, Гибрид;/images/baic/baic_bj60_2026.png;BAIC BJ60 SUV exterior

@@ -1,0 +1,109 @@
+[
+  {
+    "id": "baic_u5_plus",
+    "brand": "BAIC",
+    "model": "U5 Plus",
+    "generation": "I Рестайлинг",
+    "category": "Легковой",
+    "body_types": [
+      "Седан"
+    ],
+    "engine_types": [
+      "Бензин"
+    ],
+    "image_path": "/images/baic/baic_u5_plus_2026.png",
+    "image_search_query": "BAIC U5 Plus sedan exterior"
+  },
+  {
+    "id": "baic_x35",
+    "brand": "BAIC",
+    "model": "X35",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": [
+      "Внедорожник 5 дв."
+    ],
+    "engine_types": [
+      "Бензин"
+    ],
+    "image_path": "/images/baic/baic_x35_2026.png",
+    "image_search_query": "BAIC X35 crossover exterior"
+  },
+  {
+    "id": "baic_x55",
+    "brand": "BAIC",
+    "model": "X55",
+    "generation": "II",
+    "category": "Кроссовер",
+    "body_types": [
+      "Внедорожник 5 дв."
+    ],
+    "engine_types": [
+      "Бензин"
+    ],
+    "image_path": "/images/baic/baic_x55_2026.png",
+    "image_search_query": "BAIC X55 II crossover exterior"
+  },
+  {
+    "id": "baic_x7",
+    "brand": "BAIC",
+    "model": "X7",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": [
+      "Внедорожник 5 дв."
+    ],
+    "engine_types": [
+      "Бензин"
+    ],
+    "image_path": "/images/baic/baic_x7_2026.png",
+    "image_search_query": "BAIC X7 crossover exterior"
+  },
+  {
+    "id": "baic_x75",
+    "brand": "BAIC",
+    "model": "X75",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": [
+      "Внедорожник 5 дв."
+    ],
+    "engine_types": [
+      "Бензин"
+    ],
+    "image_path": "/images/baic/baic_x75_2026.png",
+    "image_search_query": "BAIC X75 crossover exterior"
+  },
+  {
+    "id": "baic_bj40",
+    "brand": "BAIC",
+    "model": "BJ40",
+    "generation": "I Рестайлинг / II",
+    "category": "Внедорожник",
+    "body_types": [
+      "Внедорожник 5 дв."
+    ],
+    "engine_types": [
+      "Бензин",
+      "Дизель"
+    ],
+    "image_path": "/images/baic/baic_bj40_2026.png",
+    "image_search_query": "BAIC BJ40 SUV exterior"
+  },
+  {
+    "id": "baic_bj60",
+    "brand": "BAIC",
+    "model": "BJ60",
+    "generation": "I",
+    "category": "Внедорожник",
+    "body_types": [
+      "Внедорожник 5 дв."
+    ],
+    "engine_types": [
+      "Дизель",
+      "Гибрид"
+    ],
+    "image_path": "/images/baic/baic_bj60_2026.png",
+    "image_search_query": "BAIC BJ60 SUV exterior"
+  }
+]
