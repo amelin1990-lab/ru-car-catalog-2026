@@ -1,0 +1,19 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+byd_seagull;BYD;Seagull (Dolphin Surf);I Рестайлинг;Электромобиль;Хэтчбек 5 дв.;Электро;/images/byd/byd_seagull_2026.png;BYD Seagull 2026 hatchback exterior
+byd_dolphin;BYD;Dolphin;I Рестайлинг;Электромобиль;Хэтчбек 5 дв.;Электро;/images/byd/byd_dolphin_2026.png;BYD Dolphin 2026 hatchback exterior
+byd_qin_plus;BYD;Qin Plus;I Рестайлинг;Легковой;Седан;Гибрид, Электро;/images/byd/byd_qin_plus_2026.png;BYD Qin Plus DM-i 2026 sedan exterior
+byd_qin_l;BYD;Qin L;I;Легковой;Седан;Гибрид, Электро;/images/byd/byd_qin_l_2026.png;BYD Qin L DM-i 2026 sedan exterior
+byd_seal_05;BYD;Seal 05 (Destroyer 05);I Рестайлинг;Легковой;Седан;Гибрид;/images/byd/byd_seal_05_2026.png;BYD Seal 05 DM-i 2026 sedan exterior
+byd_seal_06;BYD;Seal 06;I;Легковой;Седан, Хэтчбек 5 дв. (GT), Универсал (Touring);Гибрид, Электро;/images/byd/byd_seal_06_2026.png;BYD Seal 06 DM-i 2026 sedan exterior
+byd_seal;BYD;Seal / Seal 07;I Рестайлинг;Легковой;Седан;Электро, Гибрид;/images/byd/byd_seal_2026.png;BYD Seal 2026 electric sedan exterior
+byd_seal_08;BYD;Seal 08;I;Легковой;Седан;Электро, Гибрид;/images/byd/byd_seal_08_2026.png;BYD Seal 08 2026 sedan exterior
+byd_han;BYD;Han / Han L;I Рестайлинг / II;Легковой;Седан;Электро, Гибрид;/images/byd/byd_han_2026.png;BYD Han L 2026 sedan exterior
+byd_yuan_up;BYD;Yuan Up (Atto 2);I;Кроссовер;Внедорожник 5 дв.;Электро, Гибрид;/images/byd/byd_yuan_up_2026.png;BYD Yuan Up Atto 2 2026 SUV exterior
+byd_yuan_plus;BYD;Yuan Plus (Atto 3);I Рестайлинг;Электромобиль;Внедорожник 5 дв.;Электро;/images/byd/byd_yuan_plus_2026.png;BYD Yuan Plus Atto 3 2026 SUV exterior
+byd_song_pro;BYD;Song Pro;II;Кроссовер;Внедорожник 5 дв.;Гибрид;/images/byd/byd_song_pro_2026.png;BYD Song Pro DM-i 2026 SUV exterior
+byd_song_plus;BYD;Song Plus (Seal U);I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Гибрид, Электро;/images/byd/byd_song_plus_2026.png;BYD Song Plus Seal U 2026 SUV exterior
+byd_song_l;BYD;Song L;I;Кроссовер;Кросс-купе, Внедорожник 5 дв. (DM-i);Электро, Гибрид;/images/byd/byd_song_l_2026.png;BYD Song L 2026 crossover exterior
+byd_sealion_07;BYD;Sealion 07 (Sealion 7);I;Кроссовер;Кросс-купе;Электро, Гибрид;/images/byd/byd_sealion_07_2026.png;BYD Sealion 07 2026 electric SUV exterior
+byd_tang;BYD;Tang / Tang L;II Рестайлинг / III;Кроссовер;Внедорожник 5 дв.;Гибрид, Электро;/images/byd/byd_tang_2026.png;BYD Tang L 2026 SUV exterior
+byd_xia;BYD;Xia (M9);I;Минивэн;Минивэн;Гибрид;/images/byd/byd_xia_2026.png;BYD Xia MPV 2026 minivan exterior
+byd_shark;BYD;Shark (Shark 6);I;Пикап;Пикап двойная кабина;Гибрид;/images/byd/byd_shark_2026.png;BYD Shark 6 2026 pickup truck exterior
