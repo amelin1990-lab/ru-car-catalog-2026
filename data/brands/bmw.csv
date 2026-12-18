@@ -1,0 +1,26 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+bmw_1_series;BMW;1 Series;IV (F70);Легковой;Хэтчбек 5 дв.;Бензин, Дизель;/images/bmw/bmw_1_series_2026.png;BMW 1 Series F70 2026 hatchback exterior
+bmw_2_series;BMW;2 Series;II (G42) / Gran Coupe (F74);Легковой;Купе, Седан (Gran Coupe);Бензин, Дизель;/images/bmw/bmw_2_series_2026.png;BMW 2 Series Gran Coupe F74 2026 exterior
+bmw_3_series;BMW;3 Series;VII (G20) Рестайлинг / VIII (G50);Легковой;Седан, Универсал (Touring);Бензин, Дизель, Гибрид;/images/bmw/bmw_3_series_2026.png;BMW 3 Series 2026 sedan exterior
+bmw_4_series;BMW;4 Series;II (G22/G23/G26) Рестайлинг;Легковой;Купе, Лифтбек (Gran Coupe), Кабриолет;Бензин, Дизель;/images/bmw/bmw_4_series_2026.png;BMW 4 Series Coupe 2026 exterior
+bmw_5_series;BMW;5 Series;VIII (G60/G61/G68);Легковой;Седан, Универсал (Touring);Бензин, Дизель, Гибрид;/images/bmw/bmw_5_series_2026.png;BMW 5 Series G60 2026 sedan exterior
+bmw_7_series;BMW;7 Series;VII (G70) Рестайлинг;Легковой;Седан;Бензин, Дизель, Гибрид;/images/bmw/bmw_7_series_2026.png;BMW 7 Series G70 2026 sedan exterior
+bmw_8_series;BMW;8 Series;II (G14/G15/G16) Рестайлинг;Легковой;Купе, Лифтбек (Gran Coupe), Кабриолет;Бензин, Дизель;/images/bmw/bmw_8_series_2026.png;BMW 8 Series Gran Coupe 2026 exterior
+bmw_z4;BMW;Z4;III (G29) Рестайлинг;Спорткар;Родстер;Бензин;/images/bmw/bmw_z4_2026.png;BMW Z4 M40i 2026 roadster exterior
+bmw_x1;BMW;X1;III (U11);Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Гибрид;/images/bmw/bmw_x1_2026.png;BMW X1 U11 2026 SUV exterior
+bmw_x2;BMW;X2;II (U10);Кроссовер;Кросс-купе;Бензин, Дизель;/images/bmw/bmw_x2_2026.png;BMW X2 U10 2026 SUV coupe exterior
+bmw_x3;BMW;X3;IV (G45);Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Гибрид;/images/bmw/bmw_x3_2026.png;BMW X3 G45 2026 SUV exterior
+bmw_x4;BMW;X4;II (G02) Рестайлинг;Кроссовер;Кросс-купе;Бензин, Дизель;/images/bmw/bmw_x4_2026.png;BMW X4 G02 2026 SUV exterior
+bmw_x5;BMW;X5;V (G65) / IV (G05) Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Гибрид;/images/bmw/bmw_x5_2026.png;BMW X5 G65 2026 SUV exterior
+bmw_x6;BMW;X6;III (G06) Рестайлинг;Кроссовер;Кросс-купе;Бензин, Дизель;/images/bmw/bmw_x6_2026.png;BMW X6 G06 facelift 2026 exterior
+bmw_x7;BMW;X7;I (G07) Рестайлинг;Внедорожник;Внедорожник 5 дв.;Бензин, Дизель;/images/bmw/bmw_x7_2026.png;BMW X7 G07 facelift 2026 SUV exterior
+bmw_xm;BMW;XM;I (G09);Спорткар / Кроссовер;Внедорожник 5 дв.;Гибрид;/images/bmw/bmw_xm_2026.png;BMW XM Label 2026 SUV exterior
+bmw_i4;BMW;i4;I (G26) Рестайлинг;Электромобиль;Лифтбек (Gran Coupe);Электро;/images/bmw/bmw_i4_2026.png;BMW i4 2026 electric gran coupe exterior
+bmw_i5;BMW;i5;I (G60/G61);Электромобиль;Седан, Универсал (Touring);Электро;/images/bmw/bmw_i5_2026.png;BMW i5 2026 electric sedan exterior
+bmw_i7;BMW;i7;I (G70) Рестайлинг;Электромобиль;Седан;Электро;/images/bmw/bmw_i7_2026.png;BMW i7 2026 electric luxury sedan exterior
+bmw_ix3;BMW;iX3;II (NA5 Neue Klasse);Электромобиль;Внедорожник 5 дв.;Электро;/images/bmw/bmw_ix3_2026.png;BMW iX3 Neue Klasse 2026 electric SUV exterior
+bmw_ix;BMW;iX;I (I20) Рестайлинг;Электромобиль;Внедорожник 5 дв.;Электро;/images/bmw/bmw_ix_2026.png;BMW iX 2026 electric SUV exterior
+bmw_m2;BMW;M2;II (G87);Спорткар;Купе;Бензин;/images/bmw/bmw_m2_2026.png;BMW M2 G87 2026 coupe exterior
+bmw_m3;BMW;M3;VI (G80/G81) Рестайлинг;Спорткар;Седан, Универсал (Touring);Бензин;/images/bmw/bmw_m3_2026.png;BMW M3 Competition 2026 sedan exterior
+bmw_m4;BMW;M4;II (G82/G83) Рестайлинг;Спорткар;Купе, Кабриолет;Бензин;/images/bmw/bmw_m4_2026.png;BMW M4 Competition 2026 coupe exterior
+bmw_m5;BMW;M5;VII (G90/G99);Спорткар;Седан, Универсал (Touring);Гибрид;/images/bmw/bmw_m5_2026.png;BMW M5 G90 2026 sedan exterior
