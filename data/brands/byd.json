@@ -1,0 +1,200 @@
+[
+  {
+    "id": "byd_seagull",
+    "brand": "BYD",
+    "model": "Seagull (Dolphin Surf)",
+    "generation": "I Рестайлинг",
+    "category": "Электромобиль",
+    "body_types": ["Хэтчбек 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/byd/byd_seagull_2026.png",
+    "image_search_query": "BYD Seagull 2026 hatchback exterior"
+  },
+  {
+    "id": "byd_dolphin",
+    "brand": "BYD",
+    "model": "Dolphin",
+    "generation": "I Рестайлинг",
+    "category": "Электромобиль",
+    "body_types": ["Хэтчбек 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/byd/byd_dolphin_2026.png",
+    "image_search_query": "BYD Dolphin 2026 hatchback exterior"
+  },
+  {
+    "id": "byd_qin_plus",
+    "brand": "BYD",
+    "model": "Qin Plus",
+    "generation": "I Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Гибрид", "Электро"],
+    "image_path": "/images/byd/byd_qin_plus_2026.png",
+    "image_search_query": "BYD Qin Plus DM-i 2026 sedan exterior"
+  },
+  {
+    "id": "byd_qin_l",
+    "brand": "BYD",
+    "model": "Qin L",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Гибрид", "Электро"],
+    "image_path": "/images/byd/byd_qin_l_2026.png",
+    "image_search_query": "BYD Qin L DM-i 2026 sedan exterior"
+  },
+  {
+    "id": "byd_seal_05",
+    "brand": "BYD",
+    "model": "Seal 05 (Destroyer 05)",
+    "generation": "I Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/byd/byd_seal_05_2026.png",
+    "image_search_query": "BYD Seal 05 DM-i 2026 sedan exterior"
+  },
+  {
+    "id": "byd_seal_06",
+    "brand": "BYD",
+    "model": "Seal 06",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Седан", "Хэтчбек 5 дв. (GT)", "Универсал (Touring)"],
+    "engine_types": ["Гибрид", "Электро"],
+    "image_path": "/images/byd/byd_seal_06_2026.png",
+    "image_search_query": "BYD Seal 06 DM-i 2026 sedan exterior"
+  },
+  {
+    "id": "byd_seal",
+    "brand": "BYD",
+    "model": "Seal / Seal 07",
+    "generation": "I Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Электро", "Гибрид"],
+    "image_path": "/images/byd/byd_seal_2026.png",
+    "image_search_query": "BYD Seal 2026 electric sedan exterior"
+  },
+  {
+    "id": "byd_seal_08",
+    "brand": "BYD",
+    "model": "Seal 08",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Электро", "Гибрид"],
+    "image_path": "/images/byd/byd_seal_08_2026.png",
+    "image_search_query": "BYD Seal 08 2026 sedan exterior"
+  },
+  {
+    "id": "byd_han",
+    "brand": "BYD",
+    "model": "Han / Han L",
+    "generation": "I Рестайлинг / II",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Электро", "Гибрид"],
+    "image_path": "/images/byd/byd_han_2026.png",
+    "image_search_query": "BYD Han L 2026 sedan exterior"
+  },
+  {
+    "id": "byd_yuan_up",
+    "brand": "BYD",
+    "model": "Yuan Up (Atto 2)",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро", "Гибрид"],
+    "image_path": "/images/byd/byd_yuan_up_2026.png",
+    "image_search_query": "BYD Yuan Up Atto 2 2026 SUV exterior"
+  },
+  {
+    "id": "byd_yuan_plus",
+    "brand": "BYD",
+    "model": "Yuan Plus (Atto 3)",
+    "generation": "I Рестайлинг",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/byd/byd_yuan_plus_2026.png",
+    "image_search_query": "BYD Yuan Plus Atto 3 2026 SUV exterior"
+  },
+  {
+    "id": "byd_song_pro",
+    "brand": "BYD",
+    "model": "Song Pro",
+    "generation": "II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/byd/byd_song_pro_2026.png",
+    "image_search_query": "BYD Song Pro DM-i 2026 SUV exterior"
+  },
+  {
+    "id": "byd_song_plus",
+    "brand": "BYD",
+    "model": "Song Plus (Seal U)",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид", "Электро"],
+    "image_path": "/images/byd/byd_song_plus_2026.png",
+    "image_search_query": "BYD Song Plus Seal U 2026 SUV exterior"
+  },
+  {
+    "id": "byd_song_l",
+    "brand": "BYD",
+    "model": "Song L",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Кросс-купе", "Внедорожник 5 дв. (DM-i)"],
+    "engine_types": ["Электро", "Гибрид"],
+    "image_path": "/images/byd/byd_song_l_2026.png",
+    "image_search_query": "BYD Song L 2026 crossover exterior"
+  },
+  {
+    "id": "byd_sealion_07",
+    "brand": "BYD",
+    "model": "Sealion 07 (Sealion 7)",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Кросс-купе"],
+    "engine_types": ["Электро", "Гибрид"],
+    "image_path": "/images/byd/byd_sealion_07_2026.png",
+    "image_search_query": "BYD Sealion 07 2026 electric SUV exterior"
+  },
+  {
+    "id": "byd_tang",
+    "brand": "BYD",
+    "model": "Tang / Tang L",
+    "generation": "II Рестайлинг / III",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид", "Электро"],
+    "image_path": "/images/byd/byd_tang_2026.png",
+    "image_search_query": "BYD Tang L 2026 SUV exterior"
+  },
+  {
+    "id": "byd_xia",
+    "brand": "BYD",
+    "model": "Xia (M9)",
+    "generation": "I",
+    "category": "Минивэн",
+    "body_types": ["Минивэн"],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/byd/byd_xia_2026.png",
+    "image_search_query": "BYD Xia MPV 2026 minivan exterior"
+  },
+  {
+    "id": "byd_shark",
+    "brand": "BYD",
+    "model": "Shark (Shark 6)",
+    "generation": "I",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/byd/byd_shark_2026.png",
+    "image_search_query": "BYD Shark 6 2026 pickup truck exterior"
+  }
+]
