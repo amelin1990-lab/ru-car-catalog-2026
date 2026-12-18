@@ -1,0 +1,57 @@
+[
+  {
+    "id": "belgee_s50",
+    "brand": "Belgee",
+    "model": "S50",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/belgee/belgee_s50_2026.png",
+    "image_search_query": "Belgee S50 sedan exterior"
+  },
+  {
+    "id": "belgee_x50",
+    "brand": "Belgee",
+    "model": "X50",
+    "generation": "I / Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/belgee/belgee_x50_2026.png",
+    "image_search_query": "Belgee X50 crossover exterior"
+  },
+  {
+    "id": "belgee_x50_plus",
+    "brand": "Belgee",
+    "model": "X50+",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/belgee/belgee_x50_plus_2026.png",
+    "image_search_query": "Belgee X50 plus crossover exterior"
+  },
+  {
+    "id": "belgee_x70",
+    "brand": "Belgee",
+    "model": "X70",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/belgee/belgee_x70_2026.png",
+    "image_search_query": "Belgee X70 crossover exterior"
+  },
+  {
+    "id": "belgee_x80_phev",
+    "brand": "Belgee",
+    "model": "X80 PHEV",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/belgee/belgee_x80_phev_2026.png",
+    "image_search_query": "Belgee X80 PHEV SUV exterior"
+  }
+]
