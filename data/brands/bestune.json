@@ -1,0 +1,68 @@
+[
+  {
+    "id": "bestune_b70",
+    "brand": "Bestune",
+    "model": "B70",
+    "generation": "III Рестайлинг / IV",
+    "category": "Легковой",
+    "body_types": ["Лифтбек"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/bestune/bestune_b70_2026.png",
+    "image_search_query": "FAW Bestune B70 2025 2026 liftback exterior"
+  },
+  {
+    "id": "bestune_t55",
+    "brand": "Bestune",
+    "model": "T55",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/bestune/bestune_t55_2026.png",
+    "image_search_query": "FAW Bestune T55 crossover exterior"
+  },
+  {
+    "id": "bestune_t77",
+    "brand": "Bestune",
+    "model": "T77",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/bestune/bestune_t77_2026.png",
+    "image_search_query": "FAW Bestune T77 crossover exterior"
+  },
+  {
+    "id": "bestune_t90",
+    "brand": "Bestune",
+    "model": "T90",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/bestune/bestune_t90_2026.png",
+    "image_search_query": "FAW Bestune T90 crossover exterior"
+  },
+  {
+    "id": "bestune_t99",
+    "brand": "Bestune",
+    "model": "T99",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/bestune/bestune_t99_2026.png",
+    "image_search_query": "FAW Bestune T99 facelift SUV exterior"
+  },
+  {
+    "id": "bestune_m9",
+    "brand": "Bestune",
+    "model": "M9",
+    "generation": "I",
+    "category": "Минивэн",
+    "body_types": ["Минивэн"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/bestune/bestune_m9_2026.png",
+    "image_search_query": "FAW Bestune M9 minivan exterior"
+  }
+]
