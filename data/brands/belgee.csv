@@ -1,0 +1,6 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+belgee_s50;Belgee;S50;I;Легковой;Седан;Бензин;/images/belgee/belgee_s50_2026.png;Belgee S50 sedan exterior
+belgee_x50;Belgee;X50;I / Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин;/images/belgee/belgee_x50_2026.png;Belgee X50 crossover exterior
+belgee_x50_plus;Belgee;X50+;I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/belgee/belgee_x50_plus_2026.png;Belgee X50 plus crossover exterior
+belgee_x70;Belgee;X70;I;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/belgee/belgee_x70_2026.png;Belgee X70 crossover exterior
+belgee_x80_phev;Belgee;X80 PHEV;I;Кроссовер;Внедорожник 5 дв.;Гибрид;/images/belgee/belgee_x80_phev_2026.png;Belgee X80 PHEV SUV exterior
