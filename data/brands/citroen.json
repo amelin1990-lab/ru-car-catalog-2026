@@ -1,0 +1,90 @@
+[
+  {
+    "id": "citroen_c3",
+    "brand": "Citroen",
+    "model": "C3",
+    "generation": "IV",
+    "category": "Легковой",
+    "body_types": ["Хэтчбек 5 дв."],
+    "engine_types": ["Бензин", "Гибрид", "Электро"],
+    "image_path": "/images/citroen/citroen_c3_2026.png",
+    "image_search_query": "Citroen C3 IV 2025 2026 hatchback exterior"
+  },
+  {
+    "id": "citroen_c3_aircross",
+    "brand": "Citroen",
+    "model": "C3 Aircross",
+    "generation": "II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид", "Электро"],
+    "image_path": "/images/citroen/citroen_c3_aircross_2026.png",
+    "image_search_query": "Citroen C3 Aircross II 2025 2026 SUV exterior"
+  },
+  {
+    "id": "citroen_c4",
+    "brand": "Citroen",
+    "model": "C4",
+    "generation": "III Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Хэтчбек 5 дв."],
+    "engine_types": ["Бензин", "Дизель", "Гибрид", "Электро"],
+    "image_path": "/images/citroen/citroen_c4_2026.png",
+    "image_search_query": "Citroen C4 2025 2026 facelift exterior"
+  },
+  {
+    "id": "citroen_c4_x",
+    "brand": "Citroen",
+    "model": "C4 X",
+    "generation": "I Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Лифтбек"],
+    "engine_types": ["Бензин", "Дизель", "Гибрид", "Электро"],
+    "image_path": "/images/citroen/citroen_c4_x_2026.png",
+    "image_search_query": "Citroen C4 X 2025 2026 facelift exterior"
+  },
+  {
+    "id": "citroen_c5_aircross",
+    "brand": "Citroen",
+    "model": "C5 Aircross",
+    "generation": "I Рестайлинг / II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель", "Гибрид"],
+    "image_path": "/images/citroen/citroen_c5_aircross_2026.png",
+    "image_search_query": "Citroen C5 Aircross 2026 SUV exterior"
+  },
+  {
+    "id": "citroen_c5_x",
+    "brand": "Citroen",
+    "model": "C5 X",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Лифтбек", "Универсал повышенной проходимости"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/citroen/citroen_c5_x_2026.png",
+    "image_search_query": "Citroen C5 X 2026 exterior"
+  },
+  {
+    "id": "citroen_berlingo",
+    "brand": "Citroen",
+    "model": "Berlingo",
+    "generation": "III Рестайлинг",
+    "category": "Коммерческий / Минивэн",
+    "body_types": ["Фургон", "Компактвэн (Multispace)"],
+    "engine_types": ["Дизель", "Бензин", "Электро"],
+    "image_path": "/images/citroen/citroen_berlingo_2026.png",
+    "image_search_query": "Citroen Berlingo 2025 2026 exterior"
+  },
+  {
+    "id": "citroen_spacetourer",
+    "brand": "Citroen",
+    "model": "SpaceTourer",
+    "generation": "I Рестайлинг",
+    "category": "Минивэн",
+    "body_types": ["Минивэн"],
+    "engine_types": ["Дизель", "Электро"],
+    "image_path": "/images/citroen/citroen_spacetourer_2026.png",
+    "image_search_query": "Citroen SpaceTourer 2025 2026 minivan exterior"
+  }
+]
