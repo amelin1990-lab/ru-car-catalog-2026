@@ -1,0 +1,90 @@
+[
+  {
+    "id": "exeed_lx",
+    "brand": "Exeed",
+    "model": "LX",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/exeed/exeed_lx_2026.png",
+    "image_search_query": "Exeed LX 2026 crossover exterior"
+  },
+  {
+    "id": "exeed_txl",
+    "brand": "Exeed",
+    "model": "TXL",
+    "generation": "I (2-й рестайлинг)",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/exeed/exeed_txl_2026.png",
+    "image_search_query": "Exeed TXL 2026 SUV exterior"
+  },
+  {
+    "id": "exeed_rx",
+    "brand": "Exeed",
+    "model": "RX",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Кросс-купе"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/exeed/exeed_rx_2026.png",
+    "image_search_query": "Exeed RX 2026 SUV coupe exterior"
+  },
+  {
+    "id": "exeed_vx",
+    "brand": "Exeed",
+    "model": "VX",
+    "generation": "I Рестайлинг",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/exeed/exeed_vx_2026.png",
+    "image_search_query": "Exeed VX facelift 2026 SUV exterior"
+  },
+  {
+    "id": "exeed_exlantix_es",
+    "brand": "Exeed",
+    "model": "Exlantix ES",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Седан", "Лифтбек"],
+    "engine_types": ["Гибрид", "Электро"],
+    "image_path": "/images/exeed/exeed_exlantix_es_2026.png",
+    "image_search_query": "Exeed Exlantix ES 2026 sedan exterior"
+  },
+  {
+    "id": "exeed_exlantix_et",
+    "brand": "Exeed",
+    "model": "Exlantix ET",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид", "Электро"],
+    "image_path": "/images/exeed/exeed_exlantix_et_2026.png",
+    "image_search_query": "Exeed Exlantix ET 2026 SUV exterior"
+  },
+  {
+    "id": "exeed_exlantix_e05",
+    "brand": "Exeed",
+    "model": "Exlantix E05",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/exeed/exeed_exlantix_e05_2026.png",
+    "image_search_query": "Exeed Exlantix E05 2026 SUV exterior"
+  },
+  {
+    "id": "exeed_exlantix_e02",
+    "brand": "Exeed",
+    "model": "Exlantix E02 (ET8)",
+    "generation": "I",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/exeed/exeed_exlantix_e02_2026.png",
+    "image_search_query": "Exeed Exlantix E02 2026 SUV exterior"
+  }
+]
