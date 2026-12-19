@@ -1,0 +1,16 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+chevrolet_cobalt;Chevrolet;Cobalt;II Рестайлинг;Легковой;Седан;Бензин;/images/chevrolet/chevrolet_cobalt_2026.png;Chevrolet Cobalt sedan exterior
+chevrolet_onix;Chevrolet;Onix;II;Легковой;Седан, Хэтчбек 5 дв.;Бензин;/images/chevrolet/chevrolet_onix_2026.png;Chevrolet Onix 2026 sedan exterior
+chevrolet_monza;Chevrolet;Monza;I Рестайлинг;Легковой;Седан;Бензин, Гибрид;/images/chevrolet/chevrolet_monza_2026.png;Chevrolet Monza 2025 2026 sedan exterior
+chevrolet_tracker;Chevrolet;Tracker;II;Кроссовер;Внедорожник 5 дв.;Бензин;/images/chevrolet/chevrolet_tracker_2026.png;Chevrolet Tracker crossover exterior
+chevrolet_trax;Chevrolet;Trax;II;Кроссовер;Внедорожник 5 дв.;Бензин;/images/chevrolet/chevrolet_trax_2026.png;Chevrolet Trax 2026 crossover exterior
+chevrolet_trailblazer;Chevrolet;Trailblazer;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин;/images/chevrolet/chevrolet_trailblazer_2026.png;Chevrolet Trailblazer 2026 SUV exterior
+chevrolet_captiva;Chevrolet;Captiva;II Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин;/images/chevrolet/chevrolet_captiva_2026.png;Chevrolet Captiva 2026 SUV exterior
+chevrolet_equinox;Chevrolet;Equinox;IV;Кроссовер;Внедорожник 5 дв.;Бензин;/images/chevrolet/chevrolet_equinox_2026.png;Chevrolet Equinox 2026 SUV exterior
+chevrolet_equinox_ev;Chevrolet;Equinox EV;I;Электромобиль;Внедорожник 5 дв.;Электро;/images/chevrolet/chevrolet_equinox_ev_2026.png;Chevrolet Equinox EV 2026 electric SUV exterior
+chevrolet_blazer;Chevrolet;Blazer;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Электро;/images/chevrolet/chevrolet_blazer_2026.png;Chevrolet Blazer RS 2026 SUV exterior
+chevrolet_traverse;Chevrolet;Traverse;III;Кроссовер;Внедорожник 5 дв.;Бензин;/images/chevrolet/chevrolet_traverse_2026.png;Chevrolet Traverse 2026 SUV exterior
+chevrolet_tahoe;Chevrolet;Tahoe;V Рестайлинг;Внедорожник;Внедорожник 5 дв.;Бензин, Дизель;/images/chevrolet/chevrolet_tahoe_2026.png;Chevrolet Tahoe 2026 SUV exterior
+chevrolet_suburban;Chevrolet;Suburban;XII Рестайлинг;Внедорожник;Внедорожник 5 дв.;Бензин, Дизель;/images/chevrolet/chevrolet_suburban_2026.png;Chevrolet Suburban 2026 SUV exterior
+chevrolet_silverado;Chevrolet;Silverado 1500;IV Рестайлинг;Пикап;Пикап двойная кабина;Бензин, Дизель, Электро;/images/chevrolet/chevrolet_silverado_2026.png;Chevrolet Silverado 1500 2026 pickup truck exterior
+chevrolet_corvette;Chevrolet;Corvette;C8;Спорткар;Купе, Кабриолет;Бензин, Гибрид;/images/chevrolet/chevrolet_corvette_2026.png;Chevrolet Corvette C8 Stingray 2026 exterior
