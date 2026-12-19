@@ -1,0 +1,167 @@
+[
+  {
+    "id": "chevrolet_cobalt",
+    "brand": "Chevrolet",
+    "model": "Cobalt",
+    "generation": "II Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/chevrolet/chevrolet_cobalt_2026.png",
+    "image_search_query": "Chevrolet Cobalt sedan exterior"
+  },
+  {
+    "id": "chevrolet_onix",
+    "brand": "Chevrolet",
+    "model": "Onix",
+    "generation": "II",
+    "category": "Легковой",
+    "body_types": ["Седан", "Хэтчбек 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/chevrolet/chevrolet_onix_2026.png",
+    "image_search_query": "Chevrolet Onix 2026 sedan exterior"
+  },
+  {
+    "id": "chevrolet_monza",
+    "brand": "Chevrolet",
+    "model": "Monza",
+    "generation": "I Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/chevrolet/chevrolet_monza_2026.png",
+    "image_search_query": "Chevrolet Monza 2025 2026 sedan exterior"
+  },
+  {
+    "id": "chevrolet_tracker",
+    "brand": "Chevrolet",
+    "model": "Tracker",
+    "generation": "II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/chevrolet/chevrolet_tracker_2026.png",
+    "image_search_query": "Chevrolet Tracker crossover exterior"
+  },
+  {
+    "id": "chevrolet_trax",
+    "brand": "Chevrolet",
+    "model": "Trax",
+    "generation": "II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/chevrolet/chevrolet_trax_2026.png",
+    "image_search_query": "Chevrolet Trax 2026 crossover exterior"
+  },
+  {
+    "id": "chevrolet_trailblazer",
+    "brand": "Chevrolet",
+    "model": "Trailblazer",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/chevrolet/chevrolet_trailblazer_2026.png",
+    "image_search_query": "Chevrolet Trailblazer 2026 SUV exterior"
+  },
+  {
+    "id": "chevrolet_captiva",
+    "brand": "Chevrolet",
+    "model": "Captiva",
+    "generation": "II Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/chevrolet/chevrolet_captiva_2026.png",
+    "image_search_query": "Chevrolet Captiva 2026 SUV exterior"
+  },
+  {
+    "id": "chevrolet_equinox",
+    "brand": "Chevrolet",
+    "model": "Equinox",
+    "generation": "IV",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/chevrolet/chevrolet_equinox_2026.png",
+    "image_search_query": "Chevrolet Equinox 2026 SUV exterior"
+  },
+  {
+    "id": "chevrolet_equinox_ev",
+    "brand": "Chevrolet",
+    "model": "Equinox EV",
+    "generation": "I",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/chevrolet/chevrolet_equinox_ev_2026.png",
+    "image_search_query": "Chevrolet Equinox EV 2026 electric SUV exterior"
+  },
+  {
+    "id": "chevrolet_blazer",
+    "brand": "Chevrolet",
+    "model": "Blazer",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Электро"],
+    "image_path": "/images/chevrolet/chevrolet_blazer_2026.png",
+    "image_search_query": "Chevrolet Blazer RS 2026 SUV exterior"
+  },
+  {
+    "id": "chevrolet_traverse",
+    "brand": "Chevrolet",
+    "model": "Traverse",
+    "generation": "III",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/chevrolet/chevrolet_traverse_2026.png",
+    "image_search_query": "Chevrolet Traverse 2026 SUV exterior"
+  },
+  {
+    "id": "chevrolet_tahoe",
+    "brand": "Chevrolet",
+    "model": "Tahoe",
+    "generation": "V Рестайлинг",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель"],
+    "image_path": "/images/chevrolet/chevrolet_tahoe_2026.png",
+    "image_search_query": "Chevrolet Tahoe 2026 SUV exterior"
+  },
+  {
+    "id": "chevrolet_suburban",
+    "brand": "Chevrolet",
+    "model": "Suburban",
+    "generation": "XII Рестайлинг",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель"],
+    "image_path": "/images/chevrolet/chevrolet_suburban_2026.png",
+    "image_search_query": "Chevrolet Suburban 2026 SUV exterior"
+  },
+  {
+    "id": "chevrolet_silverado",
+    "brand": "Chevrolet",
+    "model": "Silverado 1500",
+    "generation": "IV Рестайлинг",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Бензин", "Дизель", "Электро"],
+    "image_path": "/images/chevrolet/chevrolet_silverado_2026.png",
+    "image_search_query": "Chevrolet Silverado 1500 2026 pickup truck exterior"
+  },
+  {
+    "id": "chevrolet_corvette",
+    "brand": "Chevrolet",
+    "model": "Corvette",
+    "generation": "C8",
+    "category": "Спорткар",
+    "body_types": ["Купе", "Кабриолет"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/chevrolet/chevrolet_corvette_2026.png",
+    "image_search_query": "Chevrolet Corvette C8 Stingray 2026 exterior"
+  }
+]
