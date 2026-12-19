@@ -1,0 +1,189 @@
+[
+  {
+    "id": "changan_alsvin",
+    "brand": "Changan",
+    "model": "Alsvin",
+    "generation": "III",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/changan/changan_alsvin_2026.png",
+    "image_search_query": "Changan Alsvin sedan exterior"
+  },
+  {
+    "id": "changan_eado_plus",
+    "brand": "Changan",
+    "model": "Eado Plus",
+    "generation": "III",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/changan/changan_eado_plus_2026.png",
+    "image_search_query": "Changan Eado Plus 2026 sedan exterior"
+  },
+  {
+    "id": "changan_lamore",
+    "brand": "Changan",
+    "model": "Lamore",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/changan/changan_lamore_2026.png",
+    "image_search_query": "Changan Lamore sedan exterior"
+  },
+  {
+    "id": "changan_uni_v",
+    "brand": "Changan",
+    "model": "UNI-V",
+    "generation": "I Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Лифтбек"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/changan/changan_uni_v_2026.png",
+    "image_search_query": "Changan UNI-V 2026 liftback exterior"
+  },
+  {
+    "id": "changan_cs35_plus",
+    "brand": "Changan",
+    "model": "CS35 Plus",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/changan/changan_cs35_plus_2026.png",
+    "image_search_query": "Changan CS35 Plus New crossover exterior"
+  },
+  {
+    "id": "changan_cs35_max",
+    "brand": "Changan",
+    "model": "CS35 Max",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/changan/changan_cs35_max_2026.png",
+    "image_search_query": "Changan CS35 Max 2026 crossover exterior"
+  },
+  {
+    "id": "changan_cs55_plus",
+    "brand": "Changan",
+    "model": "CS55 Plus",
+    "generation": "II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/changan/changan_cs55_plus_2026.png",
+    "image_search_query": "Changan CS55 Plus crossover exterior"
+  },
+  {
+    "id": "changan_uni_s",
+    "brand": "Changan",
+    "model": "UNI-S",
+    "generation": "II Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/changan/changan_uni_s_2026.png",
+    "image_search_query": "Changan UNI-S 2026 crossover exterior"
+  },
+  {
+    "id": "changan_uni_t",
+    "brand": "Changan",
+    "model": "UNI-T",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/changan/changan_uni_t_2026.png",
+    "image_search_query": "Changan UNI-T crossover exterior"
+  },
+  {
+    "id": "changan_uni_z",
+    "brand": "Changan",
+    "model": "UNI-Z",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/changan/changan_uni_z_2026.png",
+    "image_search_query": "Changan UNI-Z 2026 SUV exterior"
+  },
+  {
+    "id": "changan_cs75_pro",
+    "brand": "Changan",
+    "model": "CS75 Pro",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/changan/changan_cs75_pro_2026.png",
+    "image_search_query": "Changan CS75 Pro 2026 SUV exterior"
+  },
+  {
+    "id": "changan_cs75_plus",
+    "brand": "Changan",
+    "model": "CS75 Plus",
+    "generation": "III / IV (New)",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/changan/changan_cs75_plus_2026.png",
+    "image_search_query": "Changan CS75 Plus IV 2026 SUV exterior"
+  },
+  {
+    "id": "changan_uni_k",
+    "brand": "Changan",
+    "model": "UNI-K",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/changan/changan_uni_k_2026.png",
+    "image_search_query": "Changan UNI-K SUV exterior"
+  },
+  {
+    "id": "changan_uni_k_idd",
+    "brand": "Changan",
+    "model": "UNI-K iDD",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/changan/changan_uni_k_idd_2026.png",
+    "image_search_query": "Changan UNI-K iDD hybrid SUV exterior"
+  },
+  {
+    "id": "changan_cs95",
+    "brand": "Changan",
+    "model": "CS95",
+    "generation": "II Рестайлинг",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/changan/changan_cs95_2026.png",
+    "image_search_query": "Changan CS95 New SUV exterior"
+  },
+  {
+    "id": "changan_hunter_plus",
+    "brand": "Changan",
+    "model": "Hunter Plus",
+    "generation": "I",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Бензин", "Дизель"],
+    "image_path": "/images/changan/changan_hunter_plus_2026.png",
+    "image_search_query": "Changan Hunter Plus pickup truck exterior"
+  },
+  {
+    "id": "changan_star_truck",
+    "brand": "Changan",
+    "model": "Star Truck",
+    "generation": "I",
+    "category": "Коммерческий",
+    "body_types": ["Бортовой грузовик", "Фургон"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/changan/changan_star_truck_2026.png",
+    "image_search_query": "Changan Star Truck commercial vehicle exterior"
+  }
+]
