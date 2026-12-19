@@ -1,0 +1,57 @@
+[
+  {
+    "id": "daewoo_matiz",
+    "brand": "Daewoo",
+    "model": "Matiz",
+    "generation": "I (M150) Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Хэтчбек 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/daewoo/daewoo_matiz_2026.png",
+    "image_search_query": "Daewoo Matiz M150 hatchback exterior"
+  },
+  {
+    "id": "daewoo_nexia",
+    "brand": "Daewoo",
+    "model": "Nexia",
+    "generation": "I (N150) Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/daewoo/daewoo_nexia_2026.png",
+    "image_search_query": "Daewoo Nexia N150 sedan exterior"
+  },
+  {
+    "id": "daewoo_gentra",
+    "brand": "Daewoo",
+    "model": "Gentra",
+    "generation": "II",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/daewoo/daewoo_gentra_2026.png",
+    "image_search_query": "Daewoo Gentra sedan exterior"
+  },
+  {
+    "id": "daewoo_damas",
+    "brand": "Daewoo",
+    "model": "Damas",
+    "generation": "II",
+    "category": "Коммерческий / Минивэн",
+    "body_types": ["Минивэн", "Фургон"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/daewoo/daewoo_damas_2026.png",
+    "image_search_query": "Daewoo Damas II minivan exterior"
+  },
+  {
+    "id": "daewoo_labo",
+    "brand": "Daewoo",
+    "model": "Labo",
+    "generation": "I",
+    "category": "Коммерческий",
+    "body_types": ["Бортовой грузовик"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/daewoo/daewoo_labo_2026.png",
+    "image_search_query": "Daewoo Labo mini truck exterior"
+  }
+]
