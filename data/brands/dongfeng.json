@@ -1,0 +1,123 @@
+[
+  {
+    "id": "dongfeng_shine",
+    "brand": "Dongfeng",
+    "model": "Shine",
+    "generation": "I Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/dongfeng/dongfeng_shine_2026.png",
+    "image_search_query": "Dongfeng Aeolus Shine 2026 sedan exterior"
+  },
+  {
+    "id": "dongfeng_shine_max",
+    "brand": "Dongfeng",
+    "model": "Shine Max",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/dongfeng/dongfeng_shine_max_2026.png",
+    "image_search_query": "Dongfeng Shine Max sedan exterior"
+  },
+  {
+    "id": "dongfeng_dfsk_500",
+    "brand": "Dongfeng",
+    "model": "DFSK 500",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/dongfeng/dongfeng_dfsk_500_2026.png",
+    "image_search_query": "Dongfeng DFSK 500 crossover exterior"
+  },
+  {
+    "id": "dongfeng_580",
+    "brand": "Dongfeng",
+    "model": "580",
+    "generation": "I Рестайлинг / II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/dongfeng/dongfeng_580_2026.png",
+    "image_search_query": "Dongfeng 580 SUV exterior"
+  },
+  {
+    "id": "dongfeng_dfsk_ix5",
+    "brand": "Dongfeng",
+    "model": "DFSK ix5",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Кросс-купе"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/dongfeng/dongfeng_dfsk_ix5_2026.png",
+    "image_search_query": "Dongfeng DFSK ix5 coupe SUV exterior"
+  },
+  {
+    "id": "dongfeng_dfsk_ix7",
+    "brand": "Dongfeng",
+    "model": "DFSK ix7",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/dongfeng/dongfeng_dfsk_ix7_2026.png",
+    "image_search_query": "Dongfeng DFSK ix7 SUV exterior"
+  },
+  {
+    "id": "dongfeng_mage",
+    "brand": "Dongfeng",
+    "model": "Mage",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/dongfeng/dongfeng_mage_2026.png",
+    "image_search_query": "Dongfeng Aeolus Mage 2026 crossover exterior"
+  },
+  {
+    "id": "dongfeng_huge",
+    "brand": "Dongfeng",
+    "model": "Huge",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/dongfeng/dongfeng_huge_2026.png",
+    "image_search_query": "Dongfeng Aeolus Huge 2026 SUV exterior"
+  },
+  {
+    "id": "dongfeng_df6",
+    "brand": "Dongfeng",
+    "model": "DF6",
+    "generation": "I",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Дизель"],
+    "image_path": "/images/dongfeng/dongfeng_df6_2026.png",
+    "image_search_query": "Dongfeng DF6 pickup truck exterior"
+  },
+  {
+    "id": "dongfeng_z9",
+    "brand": "Dongfeng",
+    "model": "Z9",
+    "generation": "I",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Дизель", "Бензин", "Гибрид"],
+    "image_path": "/images/dongfeng/dongfeng_z9_2026.png",
+    "image_search_query": "Dongfeng Z9 2026 pickup truck exterior"
+  },
+  {
+    "id": "dongfeng_z55",
+    "brand": "Dongfeng",
+    "model": "Z55",
+    "generation": "I",
+    "category": "Коммерческий",
+    "body_types": ["Бортовой грузовик", "Фургон"],
+    "engine_types": ["Дизель"],
+    "image_path": "/images/dongfeng/dongfeng_z55_2026.png",
+    "image_search_query": "Dongfeng Z55 light commercial truck exterior"
+  }
+]
