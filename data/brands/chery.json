@@ -1,0 +1,90 @@
+[
+  {
+    "id": "chery_arrizo_8",
+    "brand": "Chery",
+    "model": "Arrizo 8",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/chery/chery_arrizo_8_2026.png",
+    "image_search_query": "Chery Arrizo 8 2026 sedan exterior"
+  },
+  {
+    "id": "chery_tiggo_4",
+    "brand": "Chery",
+    "model": "Tiggo 4",
+    "generation": "I (2-й рестайлинг)",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/chery/chery_tiggo_4_2026.png",
+    "image_search_query": "Chery Tiggo 4 2025 2026 facelift crossover exterior"
+  },
+  {
+    "id": "chery_tiggo_4_pro",
+    "brand": "Chery",
+    "model": "Tiggo 4 Pro",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/chery/chery_tiggo_4_pro_2026.png",
+    "image_search_query": "Chery Tiggo 4 Pro 18 years edition crossover exterior"
+  },
+  {
+    "id": "chery_tiggo_7_pro_max",
+    "brand": "Chery",
+    "model": "Tiggo 7 Pro Max",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/chery/chery_tiggo_7_pro_max_2026.png",
+    "image_search_query": "Chery Tiggo 7 Pro Max 2025 crossover exterior"
+  },
+  {
+    "id": "chery_tiggo_7l",
+    "brand": "Chery",
+    "model": "Tiggo 7L",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/chery/chery_tiggo_7l_2026.png",
+    "image_search_query": "Chery Tiggo 7L 2026 crossover exterior"
+  },
+  {
+    "id": "chery_tiggo_8_pro_max",
+    "brand": "Chery",
+    "model": "Tiggo 8 Pro Max",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/chery/chery_tiggo_8_pro_max_2026.png",
+    "image_search_query": "Chery Tiggo 8 Pro Max New SUV exterior"
+  },
+  {
+    "id": "chery_tiggo_9",
+    "brand": "Chery",
+    "model": "Tiggo 9",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/chery/chery_tiggo_9_2026.png",
+    "image_search_query": "Chery Tiggo 9 2026 SUV exterior"
+  },
+  {
+    "id": "chery_eq7",
+    "brand": "Chery",
+    "model": "eQ7",
+    "generation": "I",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/chery/chery_eq7_2026.png",
+    "image_search_query": "Chery eQ7 electric SUV exterior"
+  }
+]
