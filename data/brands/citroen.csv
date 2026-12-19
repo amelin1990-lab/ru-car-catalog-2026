@@ -1,0 +1,9 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+citroen_c3;Citroen;C3;IV;Легковой;Хэтчбек 5 дв.;Бензин, Гибрид, Электро;/images/citroen/citroen_c3_2026.png;Citroen C3 IV 2025 2026 hatchback exterior
+citroen_c3_aircross;Citroen;C3 Aircross;II;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид, Электро;/images/citroen/citroen_c3_aircross_2026.png;Citroen C3 Aircross II 2025 2026 SUV exterior
+citroen_c4;Citroen;C4;III Рестайлинг;Легковой;Хэтчбек 5 дв.;Бензин, Дизель, Гибрид, Электро;/images/citroen/citroen_c4_2026.png;Citroen C4 2025 2026 facelift exterior
+citroen_c4_x;Citroen;C4 X;I Рестайлинг;Легковой;Лифтбек;Бензин, Дизель, Гибрид, Электро;/images/citroen/citroen_c4_x_2026.png;Citroen C4 X 2025 2026 facelift exterior
+citroen_c5_aircross;Citroen;C5 Aircross;I Рестайлинг / II;Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Гибрид;/images/citroen/citroen_c5_aircross_2026.png;Citroen C5 Aircross 2026 SUV exterior
+citroen_c5_x;Citroen;C5 X;I;Легковой;Лифтбек, Универсал повышенной проходимости;Бензин, Гибрид;/images/citroen/citroen_c5_x_2026.png;Citroen C5 X 2026 exterior
+citroen_berlingo;Citroen;Berlingo;III Рестайлинг;Коммерческий / Минивэн;Фургон, Компактвэн (Multispace);Дизель, Бензин, Электро;/images/citroen/citroen_berlingo_2026.png;Citroen Berlingo 2025 2026 exterior
+citroen_spacetourer;Citroen;SpaceTourer;I Рестайлинг;Минивэн;Минивэн;Дизель, Электро;/images/citroen/citroen_spacetourer_2026.png;Citroen SpaceTourer 2025 2026 minivan exterior
