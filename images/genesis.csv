@@ -1,9 +1,0 @@
-id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
-genesis_g70;Genesis;G70;I (2-й рестайлинг);Легковой;Седан, Универсал (Shooting Brake);Бензин, Дизель;/images/genesis/genesis_g70_2026.png;Genesis G70 2026 sedan exterior
-genesis_g80;Genesis;G80;II Рестайлинг;Легковой;Седан;Бензин, Электро;/images/genesis/genesis_g80_2026.png;Genesis G80 2026 facelift sedan exterior
-genesis_g90;Genesis;G90;II;Легковой;Седан, Седан Long (Limousine);Бензин, Электро;/images/genesis/genesis_g90_2026.png;Genesis G90 2026 luxury sedan exterior
-genesis_gv60;Genesis;GV60;I Рестайлинг;Электромобиль;Внедорожник 5 дв.;Электро;/images/genesis/genesis_gv60_2026.png;Genesis GV60 2026 facelift electric SUV exterior
-genesis_gv70;Genesis;GV70;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Электро;/images/genesis/genesis_gv70_2026.png;Genesis GV70 2026 facelift SUV exterior
-genesis_gv80;Genesis;GV80;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Гибрид;/images/genesis/genesis_gv80_2026.png;Genesis GV80 2026 facelift SUV exterior
-genesis_gv80_coupe;Genesis;GV80 Coupe;I;Кроссовер;Кросс-купе;Бензин;/images/genesis/genesis_gv80_coupe_2026.png;Genesis GV80 Coupe 2026 SUV exterior
-genesis_gv90;Genesis;GV90;I;Внедорожник;Внедорожник 5 дв.;Электро;/images/genesis/genesis_gv90_2026.png;Genesis GV90 2026 luxury SUV exterior
