@@ -1,0 +1,16 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+ford_mondeo;Ford;Mondeo;VI (CD542);Легковой;Седан, Лифтбек (Sport);Бензин, Гибрид;/images/ford/ford_mondeo_2026.png;Ford Mondeo 2026 sedan exterior
+ford_taurus;Ford;Taurus;VIII;Легковой;Седан;Бензин, Гибрид;/images/ford/ford_taurus_2026.png;Ford Taurus 2026 sedan exterior
+ford_mustang;Ford;Mustang;VII (S650);Спорткар;Купе, Кабриолет;Бензин;/images/ford/ford_mustang_2026.png;Ford Mustang S650 GT 2026 coupe exterior
+ford_mustang_mach_e;Ford;Mustang Mach-E;I Рестайлинг;Электромобиль;Внедорожник 5 дв.;Электро;/images/ford/ford_mustang_mach_e_2026.png;Ford Mustang Mach-E 2026 electric SUV exterior
+ford_puma;Ford;Puma;II Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид, Электро;/images/ford/ford_puma_2026.png;Ford Puma 2026 crossover exterior
+ford_kuga_escape;Ford;Kuga (Escape);III Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/ford/ford_kuga_escape_2026.png;Ford Kuga Escape 2026 SUV exterior
+ford_territory;Ford;Territory (Equator Sport);II;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/ford/ford_territory_2026.png;Ford Territory 2026 SUV exterior
+ford_edge_l;Ford;Edge L;III;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/ford/ford_edge_l_2026.png;Ford Edge L 2026 SUV exterior
+ford_bronco_sport;Ford;Bronco Sport;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин;/images/ford/ford_bronco_sport_2026.png;Ford Bronco Sport 2026 SUV exterior
+ford_bronco;Ford;Bronco;VI;Внедорожник;Внедорожник 5 дв., Внедорожник 3 дв.;Бензин;/images/ford/ford_bronco_2026.png;Ford Bronco 4 door 2026 offroad SUV exterior
+ford_explorer;Ford;Explorer;VI Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/ford/ford_explorer_2026.png;Ford Explorer 2026 SUV exterior
+ford_maverick;Ford;Maverick;I Рестайлинг;Пикап;Пикап двойная кабина;Бензин, Гибрид;/images/ford/ford_maverick_2026.png;Ford Maverick 2026 pickup truck exterior
+ford_ranger;Ford;Ranger;V (T6.2);Пикап;Пикап двойная кабина;Бензин, Дизель, Гибрид;/images/ford/ford_ranger_2026.png;Ford Ranger Raptor 2026 pickup truck exterior
+ford_f150;Ford;F-150;XIV Рестайлинг;Пикап;SuperCrew, SuperCab;Бензин, Гибрид, Электро;/images/ford/ford_f150_2026.png;Ford F-150 2026 pickup truck exterior
+ford_transit;Ford;Transit / Tourneo Custom;V;Коммерческий / Минивэн;Фургон, Минивэн;Дизель, Гибрид, Электро;/images/ford/ford_transit_2026.png;Ford Tourneo Custom 2026 minivan exterior
