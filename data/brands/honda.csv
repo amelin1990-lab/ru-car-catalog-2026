@@ -1,0 +1,14 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+honda_civic;Honda;Civic;XI Рестайлинг;Легковой;Седан, Хэтчбек 5 дв.;Бензин, Гибрид;/images/honda/honda_civic_2026.png;Honda Civic 2026 sedan exterior
+honda_accord;Honda;Accord (Inspire);XI;Легковой;Седан;Бензин, Гибрид;/images/honda/honda_accord_2026.png;Honda Accord 2026 sedan exterior
+honda_prelude;Honda;Prelude;VI;Спорткар;Купе;Гибрид;/images/honda/honda_prelude_2026.png;Honda Prelude 2026 coupe exterior
+honda_hrv_vezel;Honda;HR-V (Vezel / XR-V);III;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/honda/honda_hrv_vezel_2026.png;Honda HR-V Vezel 2026 crossover exterior
+honda_zrv;Honda;ZR-V (HR-V USA);I;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/honda/honda_zrv_2026.png;Honda ZR-V 2026 crossover exterior
+honda_crv;Honda;CR-V (Breeze);VI Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/honda/honda_crv_2026.png;Honda CR-V 2026 SUV exterior
+honda_urv;Honda;UR-V (Avancier);I Рестайлинг;Кроссовер;Кросс-купе;Бензин;/images/honda/honda_urv_2026.png;Honda UR-V SUV exterior
+honda_passport;Honda;Passport;IV;Кроссовер;Внедорожник 5 дв.;Бензин;/images/honda/honda_passport_2026.png;Honda Passport 2026 SUV exterior
+honda_pilot;Honda;Pilot;IV;Кроссовер;Внедорожник 5 дв.;Бензин;/images/honda/honda_pilot_2026.png;Honda Pilot 2026 SUV exterior
+honda_ens2;Honda;e:NS2 / e:NP2;I;Электромобиль;Кросс-купе;Электро;/images/honda/honda_ens2_2026.png;Honda e:NS2 2026 electric SUV exterior
+honda_prologue;Honda;Prologue;I;Электромобиль;Внедорожник 5 дв.;Электро;/images/honda/honda_prologue_2026.png;Honda Prologue 2026 electric SUV exterior
+honda_odyssey;Honda;Odyssey (Elysion);V Рестайлинг;Минивэн;Минивэн;Бензин, Гибрид;/images/honda/honda_odyssey_2026.png;Honda Odyssey 2026 minivan exterior
+honda_ridgeline;Honda;Ridgeline;II Рестайлинг;Пикап;Пикап двойная кабина;Бензин;/images/honda/honda_ridgeline_2026.png;Honda Ridgeline 2026 pickup truck exterior
