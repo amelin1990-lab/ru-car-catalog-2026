@@ -1,0 +1,46 @@
+[
+  {
+    "id": "great_wall_poer",
+    "brand": "Great Wall",
+    "model": "Poer",
+    "generation": "I Рестайлинг",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Дизель", "Бензин", "Гибрид"],
+    "image_path": "/images/great_wall/great_wall_poer_2026.png",
+    "image_search_query": "GWM Poer 2025 2026 facelift pickup truck exterior"
+  },
+  {
+    "id": "great_wall_poer_kingkong",
+    "brand": "Great Wall",
+    "model": "Poer KingKong",
+    "generation": "I",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Бензин", "Дизель"],
+    "image_path": "/images/great_wall/great_wall_poer_kingkong_2026.png",
+    "image_search_query": "Great Wall Poer KingKong pickup truck exterior"
+  },
+  {
+    "id": "great_wall_wingle_7",
+    "brand": "Great Wall",
+    "model": "Wingle 7",
+    "generation": "I",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Дизель", "Бензин"],
+    "image_path": "/images/great_wall/great_wall_wingle_7_2026.png",
+    "image_search_query": "Great Wall Wingle 7 pickup truck exterior"
+  },
+  {
+    "id": "great_wall_shanhai_poer",
+    "brand": "Great Wall",
+    "model": "Shanhai Poer (Cannon Alpha)",
+    "generation": "I",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Бензин", "Дизель", "Гибрид"],
+    "image_path": "/images/great_wall/great_wall_shanhai_poer_2026.png",
+    "image_search_query": "GWM Cannon Alpha Shanhai Poer 2026 pickup exterior"
+  }
+]
