@@ -1,0 +1,167 @@
+[
+  {
+    "id": "ford_mondeo",
+    "brand": "Ford",
+    "model": "Mondeo",
+    "generation": "VI (CD542)",
+    "category": "Легковой",
+    "body_types": ["Седан", "Лифтбек (Sport)"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/ford/ford_mondeo_2026.png",
+    "image_search_query": "Ford Mondeo 2026 sedan exterior"
+  },
+  {
+    "id": "ford_taurus",
+    "brand": "Ford",
+    "model": "Taurus",
+    "generation": "VIII",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/ford/ford_taurus_2026.png",
+    "image_search_query": "Ford Taurus 2026 sedan exterior"
+  },
+  {
+    "id": "ford_mustang",
+    "brand": "Ford",
+    "model": "Mustang",
+    "generation": "VII (S650)",
+    "category": "Спорткар",
+    "body_types": ["Купе", "Кабриолет"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/ford/ford_mustang_2026.png",
+    "image_search_query": "Ford Mustang S650 GT 2026 coupe exterior"
+  },
+  {
+    "id": "ford_mustang_mach_e",
+    "brand": "Ford",
+    "model": "Mustang Mach-E",
+    "generation": "I Рестайлинг",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/ford/ford_mustang_mach_e_2026.png",
+    "image_search_query": "Ford Mustang Mach-E 2026 electric SUV exterior"
+  },
+  {
+    "id": "ford_puma",
+    "brand": "Ford",
+    "model": "Puma",
+    "generation": "II Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид", "Электро"],
+    "image_path": "/images/ford/ford_puma_2026.png",
+    "image_search_query": "Ford Puma 2026 crossover exterior"
+  },
+  {
+    "id": "ford_kuga_escape",
+    "brand": "Ford",
+    "model": "Kuga (Escape)",
+    "generation": "III Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/ford/ford_kuga_escape_2026.png",
+    "image_search_query": "Ford Kuga Escape 2026 SUV exterior"
+  },
+  {
+    "id": "ford_territory",
+    "brand": "Ford",
+    "model": "Territory (Equator Sport)",
+    "generation": "II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/ford/ford_territory_2026.png",
+    "image_search_query": "Ford Territory 2026 SUV exterior"
+  },
+  {
+    "id": "ford_edge_l",
+    "brand": "Ford",
+    "model": "Edge L",
+    "generation": "III",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/ford/ford_edge_l_2026.png",
+    "image_search_query": "Ford Edge L 2026 SUV exterior"
+  },
+  {
+    "id": "ford_bronco_sport",
+    "brand": "Ford",
+    "model": "Bronco Sport",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/ford/ford_bronco_sport_2026.png",
+    "image_search_query": "Ford Bronco Sport 2026 SUV exterior"
+  },
+  {
+    "id": "ford_bronco",
+    "brand": "Ford",
+    "model": "Bronco",
+    "generation": "VI",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв.", "Внедорожник 3 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/ford/ford_bronco_2026.png",
+    "image_search_query": "Ford Bronco 4 door 2026 offroad SUV exterior"
+  },
+  {
+    "id": "ford_explorer",
+    "brand": "Ford",
+    "model": "Explorer",
+    "generation": "VI Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/ford/ford_explorer_2026.png",
+    "image_search_query": "Ford Explorer 2026 SUV exterior"
+  },
+  {
+    "id": "ford_maverick",
+    "brand": "Ford",
+    "model": "Maverick",
+    "generation": "I Рестайлинг",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/ford/ford_maverick_2026.png",
+    "image_search_query": "Ford Maverick 2026 pickup truck exterior"
+  },
+  {
+    "id": "ford_ranger",
+    "brand": "Ford",
+    "model": "Ranger",
+    "generation": "V (T6.2)",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Бензин", "Дизель", "Гибрид"],
+    "image_path": "/images/ford/ford_ranger_2026.png",
+    "image_search_query": "Ford Ranger Raptor 2026 pickup truck exterior"
+  },
+  {
+    "id": "ford_f150",
+    "brand": "Ford",
+    "model": "F-150",
+    "generation": "XIV Рестайлинг",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина (SuperCrew)", "Пикап полуторная кабина (SuperCab)"],
+    "engine_types": ["Бензин", "Гибрид", "Электро"],
+    "image_path": "/images/ford/ford_f150_2026.png",
+    "image_search_query": "Ford F-150 2026 pickup truck exterior"
+  },
+  {
+    "id": "ford_transit",
+    "brand": "Ford",
+    "model": "Transit / Tourneo Custom",
+    "generation": "V",
+    "category": "Коммерческий / Минивэн",
+    "body_types": ["Фургон", "Минивэн"],
+    "engine_types": ["Дизель", "Гибрид", "Электро"],
+    "image_path": "/images/ford/ford_transit_2026.png",
+    "image_search_query": "Ford Tourneo Custom 2026 minivan exterior"
+  }
+]
