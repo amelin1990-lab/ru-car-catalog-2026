@@ -1,0 +1,10 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+gac_empow;GAC;Empow;I;Легковой;Седан;Бензин;/images/gac/gac_empow_2026.png;GAC Empow sedan exterior
+gac_gs3;GAC;GS3;II;Кроссовер;Внедорожник 5 дв.;Бензин;/images/gac/gac_gs3_2026.png;GAC GS3 Emzoom crossover exterior
+gac_gs4;GAC;GS4;III (Emkoo);Кроссовер;Внедорожник 5 дв.;Бензин;/images/gac/gac_gs4_2026.png;GAC GS4 Max Emkoo crossover exterior
+gac_gs8;GAC;GS8;II (включая Traveller);Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/gac/gac_gs8_2026.png;GAC GS8 II Traveller SUV exterior
+gac_s7;GAC;S7;I;Кроссовер;Внедорожник 5 дв.;Гибрид;/images/gac/gac_s7_2026.png;GAC S7 2026 hybrid SUV exterior
+gac_s9;GAC;S9;I;Кроссовер;Внедорожник 5 дв.;Гибрид;/images/gac/gac_s9_2026.png;GAC S9 2026 hybrid SUV exterior
+gac_aion_v;GAC;AION V;II;Электромобиль;Внедорожник 5 дв.;Электро;/images/gac/gac_aion_v_2026.png;GAC AION V II 2026 electric SUV exterior
+gac_hyptec_ht;GAC;HYPTEC HT;I;Электромобиль;Кросс-купе;Электро;/images/gac/gac_hyptec_ht_2026.png;GAC Hyptec HT electric SUV exterior
+gac_m8;GAC;M8;II;Минивэн;Минивэн;Бензин, Гибрид;/images/gac/gac_m8_2026.png;GAC M8 II minivan exterior
