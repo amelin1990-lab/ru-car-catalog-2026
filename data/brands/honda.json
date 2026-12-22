@@ -1,0 +1,145 @@
+[
+  {
+    "id": "honda_civic",
+    "brand": "Honda",
+    "model": "Civic",
+    "generation": "XI Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан", "Хэтчбек 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/honda/honda_civic_2026.png",
+    "image_search_query": "Honda Civic 2026 sedan exterior"
+  },
+  {
+    "id": "honda_accord",
+    "brand": "Honda",
+    "model": "Accord (Inspire)",
+    "generation": "XI",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/honda/honda_accord_2026.png",
+    "image_search_query": "Honda Accord 2026 sedan exterior"
+  },
+  {
+    "id": "honda_prelude",
+    "brand": "Honda",
+    "model": "Prelude",
+    "generation": "VI",
+    "category": "Спорткар",
+    "body_types": ["Купе"],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/honda/honda_prelude_2026.png",
+    "image_search_query": "Honda Prelude 2026 coupe exterior"
+  },
+  {
+    "id": "honda_hrv_vezel",
+    "brand": "Honda",
+    "model": "HR-V (Vezel / XR-V)",
+    "generation": "III",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/honda/honda_hrv_vezel_2026.png",
+    "image_search_query": "Honda HR-V Vezel 2026 crossover exterior"
+  },
+  {
+    "id": "honda_zrv",
+    "brand": "Honda",
+    "model": "ZR-V (HR-V USA)",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/honda/honda_zrv_2026.png",
+    "image_search_query": "Honda ZR-V 2026 crossover exterior"
+  },
+  {
+    "id": "honda_crv",
+    "brand": "Honda",
+    "model": "CR-V (Breeze)",
+    "generation": "VI Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/honda/honda_crv_2026.png",
+    "image_search_query": "Honda CR-V 2026 SUV exterior"
+  },
+  {
+    "id": "honda_urv",
+    "brand": "Honda",
+    "model": "UR-V (Avancier)",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Кросс-купе"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/honda/honda_urv_2026.png",
+    "image_search_query": "Honda UR-V SUV exterior"
+  },
+  {
+    "id": "honda_passport",
+    "brand": "Honda",
+    "model": "Passport",
+    "generation": "IV",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/honda/honda_passport_2026.png",
+    "image_search_query": "Honda Passport 2026 SUV exterior"
+  },
+  {
+    "id": "honda_pilot",
+    "brand": "Honda",
+    "model": "Pilot",
+    "generation": "IV",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/honda/honda_pilot_2026.png",
+    "image_search_query": "Honda Pilot 2026 SUV exterior"
+  },
+  {
+    "id": "honda_ens2",
+    "brand": "Honda",
+    "model": "e:NS2 / e:NP2",
+    "generation": "I",
+    "category": "Электромобиль",
+    "body_types": ["Кросс-купе"],
+    "engine_types": ["Электро"],
+    "image_path": "/images/honda/honda_ens2_2026.png",
+    "image_search_query": "Honda e:NS2 2026 electric SUV exterior"
+  },
+  {
+    "id": "honda_prologue",
+    "brand": "Honda",
+    "model": "Prologue",
+    "generation": "I",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/honda/honda_prologue_2026.png",
+    "image_search_query": "Honda Prologue 2026 electric SUV exterior"
+  },
+  {
+    "id": "honda_odyssey",
+    "brand": "Honda",
+    "model": "Odyssey (Elysion)",
+    "generation": "V Рестайлинг",
+    "category": "Минивэн",
+    "body_types": ["Минивэн"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/honda/honda_odyssey_2026.png",
+    "image_search_query": "Honda Odyssey 2026 minivan exterior"
+  },
+  {
+    "id": "honda_ridgeline",
+    "brand": "Honda",
+    "model": "Ridgeline",
+    "generation": "II Рестайлинг",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/honda/honda_ridgeline_2026.png",
+    "image_search_query": "Honda Ridgeline 2026 pickup truck exterior"
+  }
+]
