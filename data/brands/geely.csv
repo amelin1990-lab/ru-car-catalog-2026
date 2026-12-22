@@ -1,0 +1,12 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+geely_emgrand;Geely;Emgrand;IV;Легковой;Седан;Бензин;/images/geely/geely_emgrand_2026.png;Geely Emgrand IV sedan exterior
+geely_preface;Geely;Preface;I Рестайлинг;Легковой;Седан;Бензин;/images/geely/geely_preface_2026.png;Geely Preface 2026 sedan exterior
+geely_ex2;Geely;EX2 (Geome Xingyuan);I;Электромобиль;Хэтчбек 5 дв.;Электро;/images/geely/geely_ex2_2026.png;Geely EX2 Geome Xingyuan 2026 electric hatchback exterior
+geely_coolray;Geely;Coolray;I (2-й рестайлинг);Кроссовер;Внедорожник 5 дв.;Бензин;/images/geely/geely_coolray_2026.png;Geely Coolray New 2026 crossover exterior
+geely_cityray;Geely;Cityray;I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/geely/geely_cityray_2026.png;Geely Cityray 2026 crossover exterior
+geely_atlas;Geely;Atlas;II;Кроссовер;Внедорожник 5 дв.;Бензин;/images/geely/geely_atlas_2026.png;Geely Atlas II 2026 SUV exterior
+geely_okavango;Geely;Okavango;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин;/images/geely/geely_okavango_2026.png;Geely Okavango 2026 SUV exterior
+geely_monjaro;Geely;Monjaro;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин;/images/geely/geely_monjaro_2026.png;Geely Monjaro 2026 SUV exterior
+geely_ex5;Geely;EX5;I;Электромобиль;Внедорожник 5 дв.;Электро;/images/geely/geely_ex5_2026.png;Geely EX5 2026 electric SUV exterior
+geely_ex5_emi;Geely;EX5 EM-i (Galaxy Starship 7);I;Кроссовер;Внедорожник 5 дв.;Гибрид;/images/geely/geely_ex5_emi_2026.png;Geely EX5 EM-i Galaxy Starship 7 2026 hybrid SUV exterior
+geely_galaxy_m7;Geely;Galaxy M7;I;Кроссовер;Внедорожник 5 дв.;Гибрид;/images/geely/geely_galaxy_m7_2026.png;Geely Galaxy M7 2026 hybrid SUV exterior
