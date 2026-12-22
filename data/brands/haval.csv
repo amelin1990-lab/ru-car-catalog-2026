@@ -1,0 +1,10 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+haval_m6;Haval;M6;II;Кроссовер;Внедорожник 5 дв.;Бензин;/images/haval/haval_m6_2026.png;Haval M6 II 2026 crossover exterior
+haval_jolion;Haval;Jolion;I (2-й рестайлинг);Кроссовер;Внедорожник 5 дв.;Бензин;/images/haval/haval_jolion_2026.png;Haval Jolion 2026 facelift crossover exterior
+haval_f7;Haval;F7;II;Кроссовер;Внедорожник 5 дв.;Бензин;/images/haval/haval_f7_2026.png;Haval F7 II 2026 SUV exterior
+haval_f7x;Haval;F7x;II;Кроссовер;Кросс-купе;Бензин;/images/haval/haval_f7x_2026.png;Haval F7x II 2026 coupe SUV exterior
+haval_dargo;Haval;Dargo (включая Dargo X);I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/haval/haval_dargo_2026.png;Haval Dargo X 2026 SUV exterior
+haval_h3;Haval;H3;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин;/images/haval/haval_h3_2026.png;Haval H3 2026 facelift SUV exterior
+haval_h5;Haval;H5;II;Внедорожник;Внедорожник 5 дв.;Бензин, Дизель;/images/haval/haval_h5_2026.png;Haval H5 II 2026 SUV exterior
+haval_h7;Haval;H7;I;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/haval/haval_h7_2026.png;Haval H7 2026 SUV exterior
+haval_h9;Haval;H9;II Рестайлинг;Внедорожник;Внедорожник 5 дв.;Бензин, Дизель;/images/haval/haval_h9_2026.png;Haval H9 II 2026 SUV exterior
