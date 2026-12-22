@@ -1,0 +1,101 @@
+[
+  {
+    "id": "haval_m6",
+    "brand": "Haval",
+    "model": "M6",
+    "generation": "II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/haval/haval_m6_2026.png",
+    "image_search_query": "Haval M6 II 2026 crossover exterior"
+  },
+  {
+    "id": "haval_jolion",
+    "brand": "Haval",
+    "model": "Jolion",
+    "generation": "I (2-й рестайлинг)",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/haval/haval_jolion_2026.png",
+    "image_search_query": "Haval Jolion 2026 facelift crossover exterior"
+  },
+  {
+    "id": "haval_f7",
+    "brand": "Haval",
+    "model": "F7",
+    "generation": "II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/haval/haval_f7_2026.png",
+    "image_search_query": "Haval F7 II 2026 SUV exterior"
+  },
+  {
+    "id": "haval_f7x",
+    "brand": "Haval",
+    "model": "F7x",
+    "generation": "II",
+    "category": "Кроссовер",
+    "body_types": ["Кросс-купе"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/haval/haval_f7x_2026.png",
+    "image_search_query": "Haval F7x II 2026 coupe SUV exterior"
+  },
+  {
+    "id": "haval_dargo",
+    "brand": "Haval",
+    "model": "Dargo (включая Dargo X)",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/haval/haval_dargo_2026.png",
+    "image_search_query": "Haval Dargo X 2026 SUV exterior"
+  },
+  {
+    "id": "haval_h3",
+    "brand": "Haval",
+    "model": "H3",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/haval/haval_h3_2026.png",
+    "image_search_query": "Haval H3 2026 facelift SUV exterior"
+  },
+  {
+    "id": "haval_h5",
+    "brand": "Haval",
+    "model": "H5",
+    "generation": "II",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель"],
+    "image_path": "/images/haval/haval_h5_2026.png",
+    "image_search_query": "Haval H5 II 2026 SUV exterior"
+  },
+  {
+    "id": "haval_h7",
+    "brand": "Haval",
+    "model": "H7",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/haval/haval_h7_2026.png",
+    "image_search_query": "Haval H7 2026 SUV exterior"
+  },
+  {
+    "id": "haval_h9",
+    "brand": "Haval",
+    "model": "H9",
+    "generation": "II Рестайлинг",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель"],
+    "image_path": "/images/haval/haval_h9_2026.png",
+    "image_search_query": "Haval H9 II 2026 SUV exterior"
+  }
+]
