@@ -1,0 +1,16 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+hyundai_solaris;Hyundai;Solaris (Accent);II Рестайлинг / VI;Легковой;Седан;Бензин;/images/hyundai/hyundai_solaris_2026.png;Hyundai Accent Solaris 2026 sedan exterior
+hyundai_elantra;Hyundai;Elantra (Avante);VII (CN7) Рестайлинг;Легковой;Седан;Бензин, Гибрид;/images/hyundai/hyundai_elantra_2026.png;Hyundai Elantra 2026 sedan exterior
+hyundai_sonata;Hyundai;Sonata;VIII (DN8) Рестайлинг;Легковой;Седан;Бензин, Гибрид;/images/hyundai/hyundai_sonata_2026.png;Hyundai Sonata 2026 sedan exterior
+hyundai_grandeur;Hyundai;Grandeur (Azera);VII (GN7);Легковой;Седан;Бензин, Гибрид;/images/hyundai/hyundai_grandeur_2026.png;Hyundai Grandeur GN7 2026 luxury sedan exterior
+hyundai_bayon;Hyundai;Bayon;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/hyundai/hyundai_bayon_2026.png;Hyundai Bayon 2026 crossover exterior
+hyundai_creta;Hyundai;Creta;II Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Электро;/images/hyundai/hyundai_creta_2026.png;Hyundai Creta 2026 facelift crossover exterior
+hyundai_kona;Hyundai;Kona;II (SX2);Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид, Электро;/images/hyundai/hyundai_kona_2026.png;Hyundai Kona 2026 SUV exterior
+hyundai_mufasa;Hyundai;Mufasa;I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/hyundai/hyundai_mufasa_2026.png;Hyundai Mufasa 2026 SUV exterior
+hyundai_tucson;Hyundai;Tucson (включая Tucson L);IV (NX4) Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Гибрид;/images/hyundai/hyundai_tucson_2026.png;Hyundai Tucson 2026 facelift SUV exterior
+hyundai_santa_fe;Hyundai;Santa Fe;V (MX5);Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/hyundai/hyundai_santa_fe_2026.png;Hyundai Santa Fe 2026 SUV exterior
+hyundai_palisade;Hyundai;Palisade;II (LX3);Внедорожник;Внедорожник 5 дв.;Бензин, Гибрид;/images/hyundai/hyundai_palisade_2026.png;Hyundai Palisade II 2026 SUV exterior
+hyundai_custin;Hyundai;Custin (Custo);I;Минивэн;Минивэн;Бензин;/images/hyundai/hyundai_custin_2026.png;Hyundai Custin Custo minivan exterior
+hyundai_staria;Hyundai;Staria;I Рестайлинг;Минивэн;Минивэн, Фургон;Дизель, Бензин, Гибрид;/images/hyundai/hyundai_staria_2026.png;Hyundai Staria 2026 minivan exterior
+hyundai_santa_cruz;Hyundai;Santa Cruz;I Рестайлинг;Пикап;Пикап двойная кабина;Бензин;/images/hyundai/hyundai_santa_cruz_2026.png;Hyundai Santa Cruz 2026 pickup truck exterior
+hyundai_ioniq_9;Hyundai;IONIQ 9;I;Электромобиль;Внедорожник 5 дв.;Электро;/images/hyundai/hyundai_ioniq_9_2026.png;Hyundai IONIQ 9 2026 electric SUV exterior
