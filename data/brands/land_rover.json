@@ -1,0 +1,79 @@
+[
+  {
+    "id": "land_rover_defender",
+    "brand": "Land Rover",
+    "model": "Defender (90 / 110 / 130 / OCTA)",
+    "generation": "II (L663)",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 3 дв. (90)", "Внедорожник 5 дв. (110 / 130)"],
+    "engine_types": ["Бензин", "Дизель", "Гибрид"],
+    "image_path": "/images/land_rover/land_rover_defender_2026.png",
+    "image_search_query": "Land Rover Defender 110 OCTA 2026 SUV exterior"
+  },
+  {
+    "id": "land_rover_discovery_sport",
+    "brand": "Land Rover",
+    "model": "Discovery Sport",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель", "Гибрид"],
+    "image_path": "/images/land_rover/land_rover_discovery_sport_2026.png",
+    "image_search_query": "Land Rover Discovery Sport 2026 SUV exterior"
+  },
+  {
+    "id": "land_rover_discovery",
+    "brand": "Land Rover",
+    "model": "Discovery",
+    "generation": "V (L462) Рестайлинг",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель"],
+    "image_path": "/images/land_rover/land_rover_discovery_2026.png",
+    "image_search_query": "Land Rover Discovery V 2026 SUV exterior"
+  },
+  {
+    "id": "land_rover_range_rover_evoque",
+    "brand": "Land Rover",
+    "model": "Range Rover Evoque",
+    "generation": "II (L551) Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель", "Гибрид"],
+    "image_path": "/images/land_rover/land_rover_range_rover_evoque_2026.png",
+    "image_search_query": "Range Rover Evoque 2026 SUV exterior"
+  },
+  {
+    "id": "land_rover_range_rover_velar",
+    "brand": "Land Rover",
+    "model": "Range Rover Velar",
+    "generation": "I (L560) Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель", "Гибрид"],
+    "image_path": "/images/land_rover/land_rover_range_rover_velar_2026.png",
+    "image_search_query": "Range Rover Velar 2026 SUV exterior"
+  },
+  {
+    "id": "land_rover_range_rover_sport",
+    "brand": "Land Rover",
+    "model": "Range Rover Sport (включая SV)",
+    "generation": "III (L461)",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель", "Гибрид"],
+    "image_path": "/images/land_rover/land_rover_range_rover_sport_2026.png",
+    "image_search_query": "Range Rover Sport SV 2026 SUV exterior"
+  },
+  {
+    "id": "land_rover_range_rover",
+    "brand": "Land Rover",
+    "model": "Range Rover (включая LWB и Electric)",
+    "generation": "V (L460)",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв.", "Внедорожник 5 дв. Long (LWB)"],
+    "engine_types": ["Бензин", "Дизель", "Гибрид", "Электро"],
+    "image_path": "/images/land_rover/land_rover_range_rover_2026.png",
+    "image_search_query": "Range Rover L460 Autobiography 2026 SUV exterior"
+  }
+]
