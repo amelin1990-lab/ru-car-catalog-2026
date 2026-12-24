@@ -1,0 +1,5 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+jaecoo_j6;Jaecoo;J6 (J5);I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/jaecoo/jaecoo_j6_2026.png;Jaecoo J6 J5 2026 crossover exterior
+jaecoo_j6_ev;Jaecoo;J6 EV (iCar 03);I;Электромобиль;Внедорожник 5 дв.;Электро;/images/jaecoo/jaecoo_j6_ev_2026.png;Jaecoo J6 EV iCar 03 electric SUV exterior
+jaecoo_j7;Jaecoo;J7;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/jaecoo/jaecoo_j7_2026.png;Jaecoo J7 2026 crossover exterior
+jaecoo_j8;Jaecoo;J8;I;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/jaecoo/jaecoo_j8_2026.png;Jaecoo J8 2026 SUV exterior
