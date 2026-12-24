@@ -1,0 +1,101 @@
+[
+  {
+    "id": "lada_granta",
+    "brand": "LADA",
+    "model": "Granta",
+    "generation": "I Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан", "Лифтбек", "Универсал (Cross)"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/lada/lada_granta_2026.png",
+    "image_search_query": "LADA Granta FL sedan exterior"
+  },
+  {
+    "id": "lada_iskra",
+    "brand": "LADA",
+    "model": "Iskra",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Седан", "Универсал", "Универсал повышенной проходимости (Cross)"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/lada/lada_iskra_2026.png",
+    "image_search_query": "LADA Iskra 2025 2026 sedan exterior"
+  },
+  {
+    "id": "lada_vesta",
+    "brand": "LADA",
+    "model": "Vesta (NG)",
+    "generation": "I Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан", "Седан (Cross)", "Универсал (SW)", "Универсал повышенной проходимости (SW Cross)"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/lada/lada_vesta_2026.png",
+    "image_search_query": "LADA Vesta NG sedan exterior"
+  },
+  {
+    "id": "lada_aura",
+    "brand": "LADA",
+    "model": "Aura",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Седан Long"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/lada/lada_aura_2026.png",
+    "image_search_query": "LADA Aura sedan exterior"
+  },
+  {
+    "id": "lada_azimut",
+    "brand": "LADA",
+    "model": "Azimut",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/lada/lada_azimut_2026.png",
+    "image_search_query": "LADA Azimut 2026 crossover exterior"
+  },
+  {
+    "id": "lada_largus",
+    "brand": "LADA",
+    "model": "Largus (включая e-Largus)",
+    "generation": "I Рестайлинг",
+    "category": "Универсал / Коммерческий",
+    "body_types": ["Универсал", "Универсал повышенной проходимости (Cross)", "Фургон"],
+    "engine_types": ["Бензин", "Электро"],
+    "image_path": "/images/lada/lada_largus_2026.png",
+    "image_search_query": "LADA Largus FL Cross exterior"
+  },
+  {
+    "id": "lada_niva_legend",
+    "brand": "LADA",
+    "model": "Niva Legend (включая Niva Sport)",
+    "generation": "I",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 3 дв.", "Внедорожник 5 дв. (Bronto)"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/lada/lada_niva_legend_2026.png",
+    "image_search_query": "LADA Niva Legend 3d SUV exterior"
+  },
+  {
+    "id": "lada_niva_travel",
+    "brand": "LADA",
+    "model": "Niva Travel",
+    "generation": "I Рестайлинг",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/lada/lada_niva_travel_2026.png",
+    "image_search_query": "LADA Niva Travel SUV exterior"
+  },
+  {
+    "id": "lada_commercial",
+    "brand": "LADA",
+    "model": "Коммерческие (на базе Granta и Niva)",
+    "generation": "I",
+    "category": "Коммерческий",
+    "body_types": ["Фургон", "Бортовой грузовик", "Пикап"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/lada/lada_commercial_2026.png",
+    "image_search_query": "LADA Granta Kub commercial van exterior"
+  }
+]
