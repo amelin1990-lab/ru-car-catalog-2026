@@ -1,0 +1,8 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+land_rover_defender;Land Rover;Defender (90 / 110 / 130 / OCTA);II (L663);Внедорожник;Внедорожник 3 дв. (90), Внедорожник 5 дв. (110 / 130);Бензин, Дизель, Гибрид;/images/land_rover/land_rover_defender_2026.png;Land Rover Defender 110 OCTA 2026 SUV exterior
+land_rover_discovery_sport;Land Rover;Discovery Sport;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Гибрид;/images/land_rover/land_rover_discovery_sport_2026.png;Land Rover Discovery Sport 2026 SUV exterior
+land_rover_discovery;Land Rover;Discovery;V (L462) Рестайлинг;Внедорожник;Внедорожник 5 дв.;Бензин, Дизель;/images/land_rover/land_rover_discovery_2026.png;Land Rover Discovery V 2026 SUV exterior
+land_rover_range_rover_evoque;Land Rover;Range Rover Evoque;II (L551) Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Гибрид;/images/land_rover/land_rover_range_rover_evoque_2026.png;Range Rover Evoque 2026 SUV exterior
+land_rover_range_rover_velar;Land Rover;Range Rover Velar;I (L560) Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Гибрид;/images/land_rover/land_rover_range_rover_velar_2026.png;Range Rover Velar 2026 SUV exterior
+land_rover_range_rover_sport;Land Rover;Range Rover Sport (включая SV);III (L461);Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Гибрид;/images/land_rover/land_rover_range_rover_sport_2026.png;Range Rover Sport SV 2026 SUV exterior
+land_rover_range_rover;Land Rover;Range Rover (включая LWB и Electric);V (L460);Внедорожник;Внедорожник 5 дв., Внедорожник 5 дв. Long (LWB);Бензин, Дизель, Гибрид, Электро;/images/land_rover/land_rover_range_rover_2026.png;Range Rover L460 Autobiography 2026 SUV exterior
