@@ -1,0 +1,101 @@
+[
+  {
+    "id": "hongqi_h5",
+    "brand": "Hongqi",
+    "model": "H5",
+    "generation": "II Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/hongqi/hongqi_h5_2026.png",
+    "image_search_query": "Hongqi H5 2026 facelift sedan exterior"
+  },
+  {
+    "id": "hongqi_h6",
+    "brand": "Hongqi",
+    "model": "H6",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Лифтбек"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/hongqi/hongqi_h6_2026.png",
+    "image_search_query": "Hongqi H6 2026 liftback exterior"
+  },
+  {
+    "id": "hongqi_h9",
+    "brand": "Hongqi",
+    "model": "H9",
+    "generation": "I Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/hongqi/hongqi_h9_2026.png",
+    "image_search_query": "Hongqi H9 2026 luxury sedan exterior"
+  },
+  {
+    "id": "hongqi_guoya",
+    "brand": "Hongqi",
+    "model": "Guoya (L1)",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/hongqi/hongqi_guoya_2026.png",
+    "image_search_query": "Hongqi Guoya L1 2026 luxury sedan exterior"
+  },
+  {
+    "id": "hongqi_hs3",
+    "brand": "Hongqi",
+    "model": "HS3",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/hongqi/hongqi_hs3_2026.png",
+    "image_search_query": "Hongqi HS3 2026 crossover exterior"
+  },
+  {
+    "id": "hongqi_hs5",
+    "brand": "Hongqi",
+    "model": "HS5",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/hongqi/hongqi_hs5_2026.png",
+    "image_search_query": "Hongqi HS5 New 2026 SUV exterior"
+  },
+  {
+    "id": "hongqi_hs7",
+    "brand": "Hongqi",
+    "model": "HS7",
+    "generation": "II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/hongqi/hongqi_hs7_2026.png",
+    "image_search_query": "Hongqi HS7 II 2026 SUV exterior"
+  },
+  {
+    "id": "hongqi_ehs9",
+    "brand": "Hongqi",
+    "model": "E-HS9",
+    "generation": "I",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/hongqi/hongqi_ehs9_2026.png",
+    "image_search_query": "Hongqi E-HS9 electric SUV exterior"
+  },
+  {
+    "id": "hongqi_hq9",
+    "brand": "Hongqi",
+    "model": "HQ9",
+    "generation": "I",
+    "category": "Минивэн",
+    "body_types": ["Минивэн"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/hongqi/hongqi_hq9_2026.png",
+    "image_search_query": "Hongqi HQ9 2026 minivan exterior"
+  }
+]
