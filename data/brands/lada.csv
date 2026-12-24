@@ -1,0 +1,10 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+lada_granta;LADA;Granta;I Рестайлинг;Легковой;Седан, Лифтбек, Универсал (Cross);Бензин;/images/lada/lada_granta_2026.png;LADA Granta FL sedan exterior
+lada_iskra;LADA;Iskra;I;Легковой;Седан, Универсал, Универсал Cross;Бензин;/images/lada/lada_iskra_2026.png;LADA Iskra 2025 2026 sedan exterior
+lada_vesta;LADA;Vesta (NG);I Рестайлинг;Легковой;Седан, Седан Cross, Универсал SW, SW Cross;Бензин;/images/lada/lada_vesta_2026.png;LADA Vesta NG sedan exterior
+lada_aura;LADA;Aura;I;Легковой;Седан Long;Бензин;/images/lada/lada_aura_2026.png;LADA Aura sedan exterior
+lada_azimut;LADA;Azimut;I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/lada/lada_azimut_2026.png;LADA Azimut 2026 crossover exterior
+lada_largus;LADA;Largus (включая e-Largus);I Рестайлинг;Универсал / Коммерческий;Универсал, Cross, Фургон;Бензин, Электро;/images/lada/lada_largus_2026.png;LADA Largus FL Cross exterior
+lada_niva_legend;LADA;Niva Legend (включая Niva Sport);I;Внедорожник;Внедорожник 3 дв., Bronto;Бензин;/images/lada/lada_niva_legend_2026.png;LADA Niva Legend 3d SUV exterior
+lada_niva_travel;LADA;Niva Travel;I Рестайлинг;Внедорожник;Внедорожник 5 дв.;Бензин;/images/lada/lada_niva_travel_2026.png;LADA Niva Travel SUV exterior
+lada_commercial;LADA;Коммерческие (на базе Granta и Niva);I;Коммерческий;Фургон, Бортовой грузовик, Пикап;Бензин;/images/lada/lada_commercial_2026.png;LADA Granta Kub commercial van exterior
