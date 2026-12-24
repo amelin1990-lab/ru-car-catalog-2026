@@ -1,0 +1,46 @@
+[
+  {
+    "id": "jaecoo_j6",
+    "brand": "Jaecoo",
+    "model": "J6 (J5)",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/jaecoo/jaecoo_j6_2026.png",
+    "image_search_query": "Jaecoo J6 J5 2026 crossover exterior"
+  },
+  {
+    "id": "jaecoo_j6_ev",
+    "brand": "Jaecoo",
+    "model": "J6 EV (iCar 03)",
+    "generation": "I",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/jaecoo/jaecoo_j6_ev_2026.png",
+    "image_search_query": "Jaecoo J6 EV iCar 03 electric SUV exterior"
+  },
+  {
+    "id": "jaecoo_j7",
+    "brand": "Jaecoo",
+    "model": "J7",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/jaecoo/jaecoo_j7_2026.png",
+    "image_search_query": "Jaecoo J7 2026 crossover exterior"
+  },
+  {
+    "id": "jaecoo_j8",
+    "brand": "Jaecoo",
+    "model": "J8",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/jaecoo/jaecoo_j8_2026.png",
+    "image_search_query": "Jaecoo J8 2026 SUV exterior"
+  }
+]
