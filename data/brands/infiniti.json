@@ -1,0 +1,68 @@
+[
+  {
+    "id": "infiniti_q50",
+    "brand": "Infiniti",
+    "model": "Q50",
+    "generation": "I Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/infiniti/infiniti_q50_2026.png",
+    "image_search_query": "Infiniti Q50 Red Sport 400 sedan exterior"
+  },
+  {
+    "id": "infiniti_qx50",
+    "brand": "Infiniti",
+    "model": "QX50",
+    "generation": "II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/infiniti/infiniti_qx50_2026.png",
+    "image_search_query": "Infiniti QX50 2025 2026 SUV exterior"
+  },
+  {
+    "id": "infiniti_qx55",
+    "brand": "Infiniti",
+    "model": "QX55",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Кросс-купе"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/infiniti/infiniti_qx55_2026.png",
+    "image_search_query": "Infiniti QX55 2025 2026 crossover coupe exterior"
+  },
+  {
+    "id": "infiniti_qx60",
+    "brand": "Infiniti",
+    "model": "QX60",
+    "generation": "II Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/infiniti/infiniti_qx60_2026.png",
+    "image_search_query": "Infiniti QX60 2026 SUV exterior"
+  },
+  {
+    "id": "infiniti_qx65",
+    "brand": "Infiniti",
+    "model": "QX65",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Кросс-купе"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/infiniti/infiniti_qx65_2026.png",
+    "image_search_query": "Infiniti QX65 2026 2027 SUV coupe exterior"
+  },
+  {
+    "id": "infiniti_qx80",
+    "brand": "Infiniti",
+    "model": "QX80",
+    "generation": "III (Z63)",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/infiniti/infiniti_qx80_2026.png",
+    "image_search_query": "Infiniti QX80 2026 SUV exterior"
+  }
+]
