@@ -1,0 +1,79 @@
+[
+  {
+    "id": "li_auto_l6",
+    "brand": "Li Auto",
+    "model": "L6",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/li_auto/li_auto_l6_2026.png",
+    "image_search_query": "Li Auto L6 2026 SUV exterior"
+  },
+  {
+    "id": "li_auto_l7",
+    "brand": "Li Auto",
+    "model": "L7",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/li_auto/li_auto_l7_2026.png",
+    "image_search_query": "Li Auto L7 2026 SUV exterior"
+  },
+  {
+    "id": "li_auto_l8",
+    "brand": "Li Auto",
+    "model": "L8",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/li_auto/li_auto_l8_2026.png",
+    "image_search_query": "Li Auto L8 2026 SUV exterior"
+  },
+  {
+    "id": "li_auto_l9",
+    "brand": "Li Auto",
+    "model": "L9",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/li_auto/li_auto_l9_2026.png",
+    "image_search_query": "Li Auto L9 2026 SUV exterior"
+  },
+  {
+    "id": "li_auto_i6",
+    "brand": "Li Auto",
+    "model": "i6",
+    "generation": "I",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/li_auto/li_auto_i6_2026.png",
+    "image_search_query": "Li Auto i6 2026 electric SUV exterior"
+  },
+  {
+    "id": "li_auto_i8",
+    "brand": "Li Auto",
+    "model": "i8",
+    "generation": "I",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/li_auto/li_auto_i8_2026.png",
+    "image_search_query": "Li Auto i8 2026 electric SUV exterior"
+  },
+  {
+    "id": "li_auto_mega",
+    "brand": "Li Auto",
+    "model": "MEGA",
+    "generation": "I Рестайлинг",
+    "category": "Минивэн",
+    "body_types": ["Минивэн"],
+    "engine_types": ["Электро"],
+    "image_path": "/images/li_auto/li_auto_mega_2026.png",
+    "image_search_query": "Li Auto MEGA 2026 electric minivan exterior"
+  }
+]
