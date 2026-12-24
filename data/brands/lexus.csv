@@ -1,0 +1,14 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+lexus_is;Lexus;IS;III (2-й рестайлинг);Легковой;Седан;Бензин;/images/lexus/lexus_is_2026.png;Lexus IS 350 F Sport 2026 sedan exterior
+lexus_es;Lexus;ES;VIII;Легковой;Седан;Бензин, Гибрид, Электро;/images/lexus/lexus_es_2026.png;Lexus ES 2026 sedan exterior
+lexus_ls;Lexus;LS;V Рестайлинг;Легковой;Седан;Бензин, Гибрид;/images/lexus/lexus_ls_2026.png;Lexus LS 500 2026 luxury sedan exterior
+lexus_lc;Lexus;LC;I;Спорткар;Купе, Кабриолет;Бензин, Гибрид;/images/lexus/lexus_lc_2026.png;Lexus LC 500 2026 coupe exterior
+lexus_lbx;Lexus;LBX;I;Кроссовер;Внедорожник 5 дв.;Гибрид;/images/lexus/lexus_lbx_2026.png;Lexus LBX 2026 crossover exterior
+lexus_ux;Lexus;UX;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид, Электро;/images/lexus/lexus_ux_2026.png;Lexus UX 300h 2026 crossover exterior
+lexus_nx;Lexus;NX;II;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/lexus/lexus_nx_2026.png;Lexus NX 350 2026 SUV exterior
+lexus_rx;Lexus;RX;V;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/lexus/lexus_rx_2026.png;Lexus RX 350 500h 2026 SUV exterior
+lexus_tx;Lexus;TX;I;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/lexus/lexus_tx_2026.png;Lexus TX 350 500h 2026 SUV exterior
+lexus_rz;Lexus;RZ;I Рестайлинг;Электромобиль;Внедорожник 5 дв.;Электро;/images/lexus/lexus_rz_2026.png;Lexus RZ 450e 2026 electric SUV exterior
+lexus_gx;Lexus;GX;III (J250);Внедорожник;Внедорожник 5 дв.;Бензин, Гибрид;/images/lexus/lexus_gx_2026.png;Lexus GX 550 Overtrail 2026 SUV exterior
+lexus_lx;Lexus;LX;IV (J310);Внедорожник;Внедорожник 5 дв.;Бензин, Дизель, Гибрид;/images/lexus/lexus_lx_2026.png;Lexus LX 600 700h 2026 SUV exterior
+lexus_lm;Lexus;LM;II;Минивэн;Минивэн;Гибрид;/images/lexus/lexus_lm_2026.png;Lexus LM 500h 2026 luxury minivan exterior
