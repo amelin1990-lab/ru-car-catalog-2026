@@ -1,0 +1,16 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+kia_k3;Kia;K3 (Rio / Pegas);IV (BL7) / IV Рестайлинг;Легковой;Седан, Хэтчбек 5 дв.;Бензин;/images/kia/kia_k3_2026.png;Kia K3 2026 sedan exterior
+kia_k4;Kia;K4 (Ceed / Forte);I;Легковой;Седан, Хэтчбек 5 дв., Универсал;Бензин;/images/kia/kia_k4_2026.png;Kia K4 2026 sedan exterior
+kia_k5;Kia;K5;III (DL3) Рестайлинг;Легковой;Седан;Бензин, Гибрид;/images/kia/kia_k5_2026.png;Kia K5 2026 facelift sedan exterior
+kia_k8;Kia;K8;I (GL3) Рестайлинг;Легковой;Седан;Бензин, Гибрид;/images/kia/kia_k8_2026.png;Kia K8 2026 facelift luxury sedan exterior
+kia_sonet;Kia;Sonet;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин;/images/kia/kia_sonet_2026.png;Kia Sonet 2026 crossover exterior
+kia_seltos;Kia;Seltos;I Рестайлинг / II;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/kia/kia_seltos_2026.png;Kia Seltos 2026 crossover exterior
+kia_niro;Kia;Niro;II (SG2);Кроссовер;Внедорожник 5 дв.;Гибрид, Электро;/images/kia/kia_niro_2026.png;Kia Niro 2026 hybrid crossover exterior
+kia_sportage;Kia;Sportage;V (NQ5) Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Гибрид;/images/kia/kia_sportage_2026.png;Kia Sportage 2026 facelift SUV exterior
+kia_sorento;Kia;Sorento;IV (MQ4) Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин, Дизель, Гибрид;/images/kia/kia_sorento_2026.png;Kia Sorento 2026 facelift SUV exterior
+kia_telluride;Kia;Telluride;I Рестайлинг / II;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/kia/kia_telluride_2026.png;Kia Telluride 2026 SUV exterior
+kia_carnival;Kia;Carnival;IV (KA4) Рестайлинг;Минивэн;Минивэн;Бензин, Дизель, Гибрид;/images/kia/kia_carnival_2026.png;Kia Carnival 2026 facelift minivan exterior
+kia_tasman;Kia;Tasman;I;Пикап;Пикап двойная кабина;Бензин, Дизель;/images/kia/kia_tasman_2026.png;Kia Tasman 2026 pickup truck exterior
+kia_ev3;Kia;EV3;I;Электромобиль;Внедорожник 5 дв.;Электро;/images/kia/kia_ev3_2026.png;Kia EV3 2026 electric SUV exterior
+kia_ev5;Kia;EV5;I;Электромобиль;Внедорожник 5 дв.;Электро;/images/kia/kia_ev5_2026.png;Kia EV5 2026 electric SUV exterior
+kia_ev9;Kia;EV9;I;Электромобиль;Внедорожник 5 дв.;Электро;/images/kia/kia_ev9_2026.png;Kia EV9 2026 electric SUV exterior
