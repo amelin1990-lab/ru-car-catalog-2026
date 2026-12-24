@@ -1,0 +1,167 @@
+[
+  {
+    "id": "hyundai_solaris",
+    "brand": "Hyundai",
+    "model": "Solaris (Accent)",
+    "generation": "II Рестайлинг / VI",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/hyundai/hyundai_solaris_2026.png",
+    "image_search_query": "Hyundai Accent Solaris 2026 sedan exterior"
+  },
+  {
+    "id": "hyundai_elantra",
+    "brand": "Hyundai",
+    "model": "Elantra (Avante)",
+    "generation": "VII (CN7) Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/hyundai/hyundai_elantra_2026.png",
+    "image_search_query": "Hyundai Elantra 2026 sedan exterior"
+  },
+  {
+    "id": "hyundai_sonata",
+    "brand": "Hyundai",
+    "model": "Sonata",
+    "generation": "VIII (DN8) Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/hyundai/hyundai_sonata_2026.png",
+    "image_search_query": "Hyundai Sonata 2026 sedan exterior"
+  },
+  {
+    "id": "hyundai_grandeur",
+    "brand": "Hyundai",
+    "model": "Grandeur (Azera)",
+    "generation": "VII (GN7)",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/hyundai/hyundai_grandeur_2026.png",
+    "image_search_query": "Hyundai Grandeur GN7 2026 luxury sedan exterior"
+  },
+  {
+    "id": "hyundai_bayon",
+    "brand": "Hyundai",
+    "model": "Bayon",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/hyundai/hyundai_bayon_2026.png",
+    "image_search_query": "Hyundai Bayon 2026 crossover exterior"
+  },
+  {
+    "id": "hyundai_creta",
+    "brand": "Hyundai",
+    "model": "Creta",
+    "generation": "II Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель", "Электро"],
+    "image_path": "/images/hyundai/hyundai_creta_2026.png",
+    "image_search_query": "Hyundai Creta 2026 facelift crossover exterior"
+  },
+  {
+    "id": "hyundai_kona",
+    "brand": "Hyundai",
+    "model": "Kona",
+    "generation": "II (SX2)",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид", "Электро"],
+    "image_path": "/images/hyundai/hyundai_kona_2026.png",
+    "image_search_query": "Hyundai Kona 2026 SUV exterior"
+  },
+  {
+    "id": "hyundai_mufasa",
+    "brand": "Hyundai",
+    "model": "Mufasa",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/hyundai/hyundai_mufasa_2026.png",
+    "image_search_query": "Hyundai Mufasa 2026 SUV exterior"
+  },
+  {
+    "id": "hyundai_tucson",
+    "brand": "Hyundai",
+    "model": "Tucson (включая Tucson L)",
+    "generation": "IV (NX4) Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель", "Гибрид"],
+    "image_path": "/images/hyundai/hyundai_tucson_2026.png",
+    "image_search_query": "Hyundai Tucson 2026 facelift SUV exterior"
+  },
+  {
+    "id": "hyundai_santa_fe",
+    "brand": "Hyundai",
+    "model": "Santa Fe",
+    "generation": "V (MX5)",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/hyundai/hyundai_santa_fe_2026.png",
+    "image_search_query": "Hyundai Santa Fe 2026 SUV exterior"
+  },
+  {
+    "id": "hyundai_palisade",
+    "brand": "Hyundai",
+    "model": "Palisade",
+    "generation": "II (LX3)",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/hyundai/hyundai_palisade_2026.png",
+    "image_search_query": "Hyundai Palisade II 2026 SUV exterior"
+  },
+  {
+    "id": "hyundai_custin",
+    "brand": "Hyundai",
+    "model": "Custin (Custo)",
+    "generation": "I",
+    "category": "Минивэн",
+    "body_types": ["Минивэн"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/hyundai/hyundai_custin_2026.png",
+    "image_search_query": "Hyundai Custin Custo minivan exterior"
+  },
+  {
+    "id": "hyundai_staria",
+    "brand": "Hyundai",
+    "model": "Staria",
+    "generation": "I Рестайлинг",
+    "category": "Минивэн",
+    "body_types": ["Минивэн", "Фургон"],
+    "engine_types": ["Дизель", "Бензин", "Гибрид"],
+    "image_path": "/images/hyundai/hyundai_staria_2026.png",
+    "image_search_query": "Hyundai Staria 2026 minivan exterior"
+  },
+  {
+    "id": "hyundai_santa_cruz",
+    "brand": "Hyundai",
+    "model": "Santa Cruz",
+    "generation": "I Рестайлинг",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/hyundai/hyundai_santa_cruz_2026.png",
+    "image_search_query": "Hyundai Santa Cruz 2026 pickup truck exterior"
+  },
+  {
+    "id": "hyundai_ioniq_9",
+    "brand": "Hyundai",
+    "model": "IONIQ 9",
+    "generation": "I",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/hyundai/hyundai_ioniq_9_2026.png",
+    "image_search_query": "Hyundai IONIQ 9 2026 electric SUV exterior"
+  }
+]
