@@ -1,0 +1,10 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+hongqi_h5;Hongqi;H5;II Рестайлинг;Легковой;Седан;Бензин;/images/hongqi/hongqi_h5_2026.png;Hongqi H5 2026 facelift sedan exterior
+hongqi_h6;Hongqi;H6;I;Легковой;Лифтбек;Бензин;/images/hongqi/hongqi_h6_2026.png;Hongqi H6 2026 liftback exterior
+hongqi_h9;Hongqi;H9;I Рестайлинг;Легковой;Седан;Бензин;/images/hongqi/hongqi_h9_2026.png;Hongqi H9 2026 luxury sedan exterior
+hongqi_guoya;Hongqi;Guoya (L1);I;Легковой;Седан;Гибрид;/images/hongqi/hongqi_guoya_2026.png;Hongqi Guoya L1 2026 luxury sedan exterior
+hongqi_hs3;Hongqi;HS3;I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/hongqi/hongqi_hs3_2026.png;Hongqi HS3 2026 crossover exterior
+hongqi_hs5;Hongqi;HS5;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин;/images/hongqi/hongqi_hs5_2026.png;Hongqi HS5 New 2026 SUV exterior
+hongqi_hs7;Hongqi;HS7;II;Кроссовер;Внедорожник 5 дв.;Бензин;/images/hongqi/hongqi_hs7_2026.png;Hongqi HS7 II 2026 SUV exterior
+hongqi_ehs9;Hongqi;E-HS9;I;Электромобиль;Внедорожник 5 дв.;Электро;/images/hongqi/hongqi_ehs9_2026.png;Hongqi E-HS9 electric SUV exterior
+hongqi_hq9;Hongqi;HQ9;I;Минивэн;Минивэн;Бензин;/images/hongqi/hongqi_hq9_2026.png;Hongqi HQ9 2026 minivan exterior
