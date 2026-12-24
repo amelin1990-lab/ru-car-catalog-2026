@@ -1,0 +1,79 @@
+[
+  {
+    "id": "jetour_x50",
+    "brand": "Jetour",
+    "model": "X50",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/jetour/jetour_x50_2026.png",
+    "image_search_query": "Jetour X50 crossover exterior"
+  },
+  {
+    "id": "jetour_dashing",
+    "brand": "Jetour",
+    "model": "Dashing",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/jetour/jetour_dashing_2026.png",
+    "image_search_query": "Jetour Dashing 2026 crossover exterior"
+  },
+  {
+    "id": "jetour_x70",
+    "brand": "Jetour",
+    "model": "X70",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/jetour/jetour_x70_2026.png",
+    "image_search_query": "Jetour X70 SUV exterior"
+  },
+  {
+    "id": "jetour_x70_plus",
+    "brand": "Jetour",
+    "model": "X70 Plus",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/jetour/jetour_x70_plus_2026.png",
+    "image_search_query": "Jetour X70 Plus 2026 SUV exterior"
+  },
+  {
+    "id": "jetour_x90_plus",
+    "brand": "Jetour",
+    "model": "X90 Plus",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/jetour/jetour_x90_plus_2026.png",
+    "image_search_query": "Jetour X90 Plus 2026 SUV exterior"
+  },
+  {
+    "id": "jetour_t1",
+    "brand": "Jetour",
+    "model": "T1 (включая T1 Гибрид)",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/jetour/jetour_t1_2026.png",
+    "image_search_query": "Jetour T1 2026 SUV exterior"
+  },
+  {
+    "id": "jetour_t2",
+    "brand": "Jetour",
+    "model": "T2",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/jetour/jetour_t2_2026.png",
+    "image_search_query": "Jetour T2 2026 offroad SUV exterior"
+  }
+]
