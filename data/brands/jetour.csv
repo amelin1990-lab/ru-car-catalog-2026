@@ -1,0 +1,8 @@
+id;brand;model;generation;category;body_types;engine_types;image_path;image_search_query
+jetour_x50;Jetour;X50;I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/jetour/jetour_x50_2026.png;Jetour X50 crossover exterior
+jetour_dashing;Jetour;Dashing;I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/jetour/jetour_dashing_2026.png;Jetour Dashing 2026 crossover exterior
+jetour_x70;Jetour;X70;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин;/images/jetour/jetour_x70_2026.png;Jetour X70 SUV exterior
+jetour_x70_plus;Jetour;X70 Plus;I Рестайлинг;Кроссовер;Внедорожник 5 дв.;Бензин;/images/jetour/jetour_x70_plus_2026.png;Jetour X70 Plus 2026 SUV exterior
+jetour_x90_plus;Jetour;X90 Plus;I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/jetour/jetour_x90_plus_2026.png;Jetour X90 Plus 2026 SUV exterior
+jetour_t1;Jetour;T1 (включая T1 Гибрид);I;Кроссовер;Внедорожник 5 дв.;Бензин, Гибрид;/images/jetour/jetour_t1_2026.png;Jetour T1 2026 SUV exterior
+jetour_t2;Jetour;T2;I;Кроссовер;Внедорожник 5 дв.;Бензин;/images/jetour/jetour_t2_2026.png;Jetour T2 2026 offroad SUV exterior
