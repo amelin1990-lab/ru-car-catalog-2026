@@ -1,0 +1,167 @@
+[
+  {
+    "id": "kia_k3",
+    "brand": "Kia",
+    "model": "K3 (Rio / Pegas)",
+    "generation": "IV (BL7) / IV Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан", "Хэтчбек 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/kia/kia_k3_2026.png",
+    "image_search_query": "Kia K3 2026 sedan exterior"
+  },
+  {
+    "id": "kia_k4",
+    "brand": "Kia",
+    "model": "K4 (Ceed / Forte)",
+    "generation": "I",
+    "category": "Легковой",
+    "body_types": ["Седан", "Хэтчбек 5 дв.", "Универсал"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/kia/kia_k4_2026.png",
+    "image_search_query": "Kia K4 2026 sedan exterior"
+  },
+  {
+    "id": "kia_k5",
+    "brand": "Kia",
+    "model": "K5",
+    "generation": "III (DL3) Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/kia/kia_k5_2026.png",
+    "image_search_query": "Kia K5 2026 facelift sedan exterior"
+  },
+  {
+    "id": "kia_k8",
+    "brand": "Kia",
+    "model": "K8",
+    "generation": "I (GL3) Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/kia/kia_k8_2026.png",
+    "image_search_query": "Kia K8 2026 facelift luxury sedan exterior"
+  },
+  {
+    "id": "kia_sonet",
+    "brand": "Kia",
+    "model": "Sonet",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/kia/kia_sonet_2026.png",
+    "image_search_query": "Kia Sonet 2026 crossover exterior"
+  },
+  {
+    "id": "kia_seltos",
+    "brand": "Kia",
+    "model": "Seltos",
+    "generation": "I Рестайлинг / II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/kia/kia_seltos_2026.png",
+    "image_search_query": "Kia Seltos 2026 crossover exterior"
+  },
+  {
+    "id": "kia_niro",
+    "brand": "Kia",
+    "model": "Niro",
+    "generation": "II (SG2)",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид", "Электро"],
+    "image_path": "/images/kia/kia_niro_2026.png",
+    "image_search_query": "Kia Niro 2026 hybrid crossover exterior"
+  },
+  {
+    "id": "kia_sportage",
+    "brand": "Kia",
+    "model": "Sportage",
+    "generation": "V (NQ5) Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель", "Гибрид"],
+    "image_path": "/images/kia/kia_sportage_2026.png",
+    "image_search_query": "Kia Sportage 2026 facelift SUV exterior"
+  },
+  {
+    "id": "kia_sorento",
+    "brand": "Kia",
+    "model": "Sorento",
+    "generation": "IV (MQ4) Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель", "Гибрид"],
+    "image_path": "/images/kia/kia_sorento_2026.png",
+    "image_search_query": "Kia Sorento 2026 facelift SUV exterior"
+  },
+  {
+    "id": "kia_telluride",
+    "brand": "Kia",
+    "model": "Telluride",
+    "generation": "I Рестайлинг / II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/kia/kia_telluride_2026.png",
+    "image_search_query": "Kia Telluride 2026 SUV exterior"
+  },
+  {
+    "id": "kia_carnival",
+    "brand": "Kia",
+    "model": "Carnival",
+    "generation": "IV (KA4) Рестайлинг",
+    "category": "Минивэн",
+    "body_types": ["Минивэн"],
+    "engine_types": ["Бензин", "Дизель", "Гибрид"],
+    "image_path": "/images/kia/kia_carnival_2026.png",
+    "image_search_query": "Kia Carnival 2026 facelift minivan exterior"
+  },
+  {
+    "id": "kia_tasman",
+    "brand": "Kia",
+    "model": "Tasman",
+    "generation": "I",
+    "category": "Пикап",
+    "body_types": ["Пикап двойная кабина"],
+    "engine_types": ["Бензин", "Дизель"],
+    "image_path": "/images/kia/kia_tasman_2026.png",
+    "image_search_query": "Kia Tasman 2026 pickup truck exterior"
+  },
+  {
+    "id": "kia_ev3",
+    "brand": "Kia",
+    "model": "EV3",
+    "generation": "I",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/kia/kia_ev3_2026.png",
+    "image_search_query": "Kia EV3 2026 electric SUV exterior"
+  },
+  {
+    "id": "kia_ev5",
+    "brand": "Kia",
+    "model": "EV5",
+    "generation": "I",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/kia/kia_ev5_2026.png",
+    "image_search_query": "Kia EV5 2026 electric SUV exterior"
+  },
+  {
+    "id": "kia_ev9",
+    "brand": "Kia",
+    "model": "EV9",
+    "generation": "I",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/kia/kia_ev9_2026.png",
+    "image_search_query": "Kia EV9 2026 electric SUV exterior"
+  }
+]
