@@ -1,0 +1,145 @@
+[
+  {
+    "id": "lexus_is",
+    "brand": "Lexus",
+    "model": "IS",
+    "generation": "III (2-й рестайлинг)",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин"],
+    "image_path": "/images/lexus/lexus_is_2026.png",
+    "image_search_query": "Lexus IS 350 F Sport 2026 sedan exterior"
+  },
+  {
+    "id": "lexus_es",
+    "brand": "Lexus",
+    "model": "ES",
+    "generation": "VIII",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин", "Гибрид", "Электро"],
+    "image_path": "/images/lexus/lexus_es_2026.png",
+    "image_search_query": "Lexus ES 2026 sedan exterior"
+  },
+  {
+    "id": "lexus_ls",
+    "brand": "Lexus",
+    "model": "LS",
+    "generation": "V Рестайлинг",
+    "category": "Легковой",
+    "body_types": ["Седан"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/lexus/lexus_ls_2026.png",
+    "image_search_query": "Lexus LS 500 2026 luxury sedan exterior"
+  },
+  {
+    "id": "lexus_lc",
+    "brand": "Lexus",
+    "model": "LC",
+    "generation": "I",
+    "category": "Спорткар",
+    "body_types": ["Купе", "Кабриолет"],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/lexus/lexus_lc_2026.png",
+    "image_search_query": "Lexus LC 500 2026 coupe exterior"
+  },
+  {
+    "id": "lexus_lbx",
+    "brand": "Lexus",
+    "model": "LBX",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/lexus/lexus_lbx_2026.png",
+    "image_search_query": "Lexus LBX 2026 crossover exterior"
+  },
+  {
+    "id": "lexus_ux",
+    "brand": "Lexus",
+    "model": "UX",
+    "generation": "I Рестайлинг",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид", "Электро"],
+    "image_path": "/images/lexus/lexus_ux_2026.png",
+    "image_search_query": "Lexus UX 300h 2026 crossover exterior"
+  },
+  {
+    "id": "lexus_nx",
+    "brand": "Lexus",
+    "model": "NX",
+    "generation": "II",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/lexus/lexus_nx_2026.png",
+    "image_search_query": "Lexus NX 350 2026 SUV exterior"
+  },
+  {
+    "id": "lexus_rx",
+    "brand": "Lexus",
+    "model": "RX",
+    "generation": "V",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/lexus/lexus_rx_2026.png",
+    "image_search_query": "Lexus RX 350 500h 2026 SUV exterior"
+  },
+  {
+    "id": "lexus_tx",
+    "brand": "Lexus",
+    "model": "TX",
+    "generation": "I",
+    "category": "Кроссовер",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/lexus/lexus_tx_2026.png",
+    "image_search_query": "Lexus TX 350 500h 2026 SUV exterior"
+  },
+  {
+    "id": "lexus_rz",
+    "brand": "Lexus",
+    "model": "RZ",
+    "generation": "I Рестайлинг",
+    "category": "Электромобиль",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Электро"],
+    "image_path": "/images/lexus/lexus_rz_2026.png",
+    "image_search_query": "Lexus RZ 450e 2026 electric SUV exterior"
+  },
+  {
+    "id": "lexus_gx",
+    "brand": "Lexus",
+    "model": "GX",
+    "generation": "III (J250)",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Гибрид"],
+    "image_path": "/images/lexus/lexus_gx_2026.png",
+    "image_search_query": "Lexus GX 550 Overtrail 2026 SUV exterior"
+  },
+  {
+    "id": "lexus_lx",
+    "brand": "Lexus",
+    "model": "LX",
+    "generation": "IV (J310)",
+    "category": "Внедорожник",
+    "body_types": ["Внедорожник 5 дв."],
+    "engine_types": ["Бензин", "Дизель", "Гибрид"],
+    "image_path": "/images/lexus/lexus_lx_2026.png",
+    "image_search_query": "Lexus LX 600 700h 2026 SUV exterior"
+  },
+  {
+    "id": "lexus_lm",
+    "brand": "Lexus",
+    "model": "LM",
+    "generation": "II",
+    "category": "Минивэн",
+    "body_types": ["Минивэн"],
+    "engine_types": ["Гибрид"],
+    "image_path": "/images/lexus/lexus_lm_2026.png",
+    "image_search_query": "Lexus LM 500h 2026 luxury minivan exterior"
+  }
+]
